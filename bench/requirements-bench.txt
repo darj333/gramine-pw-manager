@@ -1,8 +1,22 @@
-# Install with:  venv/bin/pip install --no-compile -r requirements-bench.txt
-# (--no-compile: .pyc headers embed source mtime and would enter
-#  sgx.trusted_files, changing MRENCLAVE between otherwise identical builds)
+# Install with:
+#   python3 -m venv venv
+#   venv/bin/pip install --no-compile --only-binary=:all: --require-hashes -r requirements-bench.txt
 #
-# Pinned to the version the project has used since Phase 2. The native wheel
-# of argon2-cffi-bindings is recorded in every result row; the same wheel must
-# be used in all three environments on the Azure VM.
-argon2-cffi==23.1.0
+# --no-compile    : .pyc headers embed source mtime and would enter sgx.trusted_files (Class 8)
+# --require-hashes: every package, including the native ones, is pinned to an exact wheel.
+#   argon2-cffi 23.1.0 does not pin argon2-cffi-bindings; left floating, the native
+#   Argon2 code could differ between the laptop and the cloud VM.
+# The argon2-cffi-bindings wheel is abi3 (one file for CPython 3.10 and 3.12), so the
+# native Argon2 code is byte-identical on the local box (3.12) and Ubuntu 22.04 (3.10).
+# pycparser 3.12 has no Python 3.10 release; 3.11 installs on both.
+# Hashes checked against PyPI on 2026-12-04 (pip download, cp310 and cp312, manylinux x86_64).
+
+argon2-cffi==23.1.0 \
+    --hash=sha256:c670642b78ba29641818ab2e68bd4e6a78ba53b7eff7b4c3815ae16abf91c7ea
+argon2-cffi-bindings==26.2.0 \
+    --hash=sha256:2d475baecbcb506e40ab1cb05a84c9cc913a8950061a4045fd0ec0eb54aa7fa2
+cffi==2.1.1 \
+    --hash=sha256:194cffa889098ced9976c3fc6340305e43f6303657d298da55366907c05c22d6 \
+    --hash=sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf
+pycparser==3.11 \
+    --hash=sha256:51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80

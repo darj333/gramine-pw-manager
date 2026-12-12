@@ -18,18 +18,25 @@ Contract with the driver (run_bench.py):
 
 Timing: only the hash_secret_raw() call is timed in-process (perf_counter_ns).
 Process start-up, interpreter import and Gramine/enclave load are NOT in
-kdf_ns; the driver measures whole-process wall time separately, and import
-cost is reported here as import_ns.
+kdf_ns; the driver measures whole-process wall time separately (and host-side
+rusage via wait4), and import cost is reported here as import_ns.
 
-Under Gramine, clock reads may be served via an OCALL (not verified); the
-cost is far below the millisecond scale of the measurements but should be
-stated.
+kdf_ns includes libargon2's secure wipe of the whole memory area before
+free() (clear_internal_memory in the vendored reference code), i.e. about
+one extra write pass over m KiB on top of the t passes.
+
+Per-call rusage deltas (minor/major faults, context switches) are recorded.
+Natively they show whether a "warm" call re-faults its pages (above glibc's
+mmap threshold every call does). Under Gramine, getrusage() is answered by
+the library OS, so these numbers are NOT host page faults or EPC faults
+[verify what Gramine reports]; the host-side numbers come from the driver.
 """
 import sys
 
-sys.dont_write_bytecode = True  
+sys.dont_write_bytecode = True
 
 import argparse
+import hashlib
 import json
 import os
 import time
@@ -46,6 +53,10 @@ def parse_args(argv):
     ap.add_argument("--p", type=int, default=4, help="parallelism (lanes/threads)")
     ap.add_argument("--reps", type=int, default=1,
                     help="KDF calls in THIS process (1 = cold, >1 = warm series)")
+    ap.add_argument("--salt-id", type=int, default=0,
+                    help="0 = the fixed default salt; k>0 = sha256('salt-k')[:16]. "
+                         "Different salts give different (still deterministic) Argon2 "
+                         "reference sequences; used to test sequence sensitivity near the EPC")
     return ap.parse_args(argv)
 
 
@@ -53,19 +64,31 @@ def read_vmhwm_kib():
     try:
         with open("/proc/self/status") as f:
             for line in f:
-                if line.startswith("VmHWM:"): #virtual memory high-water mark
+                if line.startswith("VmHWM:"):  # peak resident set size
                     return int(line.split()[1])
     except Exception:
         pass
     return None
 
 
-def read_maxrss_kib():
+def _rusage():
     try:
         import resource
-        return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss  # KiB on Linux - peak memory usage
+        return resource.getrusage(resource.RUSAGE_SELF)
     except Exception:
         return None
+
+
+def read_maxrss_kib():
+    r = _rusage()
+    return r.ru_maxrss if r else None  # KiB on Linux
+
+
+def rusage_delta(a, b):
+    if a is None or b is None:
+        return None
+    return {"minflt": b.ru_minflt - a.ru_minflt, "majflt": b.ru_majflt - a.ru_majflt,
+            "nvcsw": b.ru_nvcsw - a.ru_nvcsw, "nivcsw": b.ru_nivcsw - a.ru_nivcsw}
 
 
 def dist_version(name):
@@ -86,16 +109,19 @@ def main(argv):
               file=sys.stderr)
         return 2
 
+    salt = SALT if a.salt_id == 0 else hashlib.sha256(f"salt-{a.salt_id}".encode()).digest()[:16]
+
     t_imp0 = time.perf_counter_ns()
     from argon2.low_level import hash_secret_raw, Type
     import_ns = time.perf_counter_ns() - t_imp0
 
-    kdf_ns, digests = [], []
+    kdf_ns, digests, ru = [], [], []
     for _ in range(a.reps):
+        r0 = _rusage()
         t0 = time.perf_counter_ns()
         d = hash_secret_raw(
             secret=PASSWORD,
-            salt=SALT,
+            salt=salt,
             time_cost=a.t,
             memory_cost=a.m,
             parallelism=a.p,
@@ -103,21 +129,25 @@ def main(argv):
             type=Type.ID,
         )
         t1 = time.perf_counter_ns()
+        r1 = _rusage()
         kdf_ns.append(t1 - t0)
         digests.append(d.hex())
+        ru.append(rusage_delta(r0, r1))
 
     # Argon2 rounds memory down to a multiple of 4*p blocks (4 sync points
-    # per pass, p lanes); the working set is this value, not the raw m.
-    m_eff = (a.m // (4 * a.p)) * 4 * a.p
+    # per pass, p lanes), with a minimum of 8*p; the working set is this value.
+    m_eff = max(8 * a.p, (a.m // (4 * a.p)) * 4 * a.p)
 
     out = {
-        "schema": 1,
+        "schema": 2,
         "m_kib": a.m,
         "m_effective_kib": m_eff,
         "t": a.t,
         "p": a.p,
         "reps": a.reps,
+        "salt_id": a.salt_id,
         "kdf_ns": kdf_ns,
+        "rusage_per_call": ru,
         "digest": digests[0],
         "digest_consistent": len(set(digests)) == 1,
         "import_ns": import_ns,

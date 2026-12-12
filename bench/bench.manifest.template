@@ -27,15 +27,23 @@
 #   sgx_debug     : "1" or "0"
 #   enable_stats  : "1" or "0"
 #   preheat       : "1" or "0" (emits sgx.preheat_enclave only when "1")
+#   disable_aslr  : "1" or "0" (emits loader.insecure__disable_aslr only when "1").
+#                   Added 2026-12-04: with ASLR on, the largest contiguous free range in a
+#                   static enclave varied run to run, so a single m-KiB Argon2 allocation
+#                   near the size limit failed at random (768 MiB failed, 832 MiB succeeded
+#                   in a 1G enclave). Default 0 (Gramine default: ASLR on).
 
 libos.entrypoint = "{{ entrypoint }}"
 loader.log_level = "{{ log_level }}"
 loader.env.LD_LIBRARY_PATH = "/lib:{{ arch_libdir }}:/usr/{{ arch_libdir }}"
 # Explicit PYTHONPATH instead of venv auto-detection (pyvenv.cfg permission
 # issue, Phase 2 issue 3). Python version is a variable: the local dev box is
-# 3.12 (noble) and the Azure target is 3.10 (jammy).
+# 3.12 (noble) and the cloud target is 3.10 (jammy).
 loader.env.PYTHONPATH = "{{ venv_dir }}/lib/python{{ py_ver }}/site-packages"
 loader.insecure__use_cmdline_argv = true
+{% if disable_aslr == '1' %}
+loader.insecure__disable_aslr = true
+{% endif %}
 sys.enable_sigterm_injection = true
 
 fs.mounts = [
@@ -74,5 +82,4 @@ sgx.trusted_files = [
 {% endfor %}
   "file:bench_kdf.py",
 ]
-
 
