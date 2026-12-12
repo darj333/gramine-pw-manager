@@ -1,0 +1,1053 @@
+1052 trials to run (0 already recorded)
+[1/1052] id=0 sgx-static 8G m=19456 t=3 p=4 -> ok 16.83s
+[2/1052] id=1 sgx-static 4G m=812648 t=3 p=1 -> ok 12.54s
+[3/1052] id=2 native  m=2097152 t=3 p=4 -> ok 1.69s
+[4/1052] id=3 sgx-static 4G m=4096 t=3 p=4 -> ok 8.97s
+[5/1052] id=4 sgx-static 4G m=812656 t=2 p=4 -> ok 10.87s
+[6/1052] id=5 sgx-static 8G m=81268 t=3 p=1 -> ok 16.88s
+[7/1052] id=6 sgx-edmm default m=6907504 t=3 p=4 -> ok 63.85s
+[8/1052] id=7 native  m=4875888 t=3 p=4 -> ok 4.01s
+[9/1052] id=8 sgx-static 8G m=2031616 t=3 p=4 -> ok 21.93s
+[10/1052] id=9 sgx-edmm default m=65536 t=3 p=4 -> ok 10.86s
+[11/1052] id=10 sgx-static 8G m=65536 t=3 p=4 -> ok 16.97s
+[12/1052] id=11 sgx-static 8G m=812656 t=2 p=4 -> ok 18.65s
+[13/1052] id=12 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.62s
+[14/1052] id=13 native  m=812648 t=3 p=1 -> ok 2.14s
+[15/1052] id=14 native  m=812656 t=2 p=4 -> ok 0.53s
+[16/1052] id=15 sgx-static 4G m=812648 t=3 p=1 -> ok 12.56s
+[17/1052] id=16 sgx-static 8G m=19456 t=3 p=4 -> ok 16.85s
+[18/1052] id=17 direct  m=406336 t=3 p=4 -> ok 1.63s
+[19/1052] id=18 sgx-edmm default m=8126464 t=3 p=1 -> ok 245.65s
+[20/1052] id=19 native  m=812656 t=1 p=4 -> ok 0.39s
+[21/1052] id=20 direct  m=4063232 t=2 p=4 -> ok 3.59s
+[22/1052] id=21 direct  m=4063232 t=1 p=4 -> ok 2.78s
+[23/1052] id=22 sgx-static 4G m=812656 t=2 p=4 -> ok 10.85s
+[24/1052] id=23 sgx-static 8G m=6094848 t=3 p=4 -> ok 32.70s
+[25/1052] id=24 sgx-static 8G m=2031616 t=3 p=4 -> ok 22.15s
+[26/1052] id=25 native  m=4063232 t=2 p=4 -> ok 2.55s
+[27/1052] id=26 native  m=812656 t=3 p=4 -> ok 0.69s
+[28/1052] id=27 sgx-edmm default m=10158080 t=3 p=4 -> ok 392.48s
+[29/1052] id=28 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.47s
+[30/1052] id=29 sgx-edmm default m=8126464 t=3 p=4 -> ok 109.90s
+[31/1052] id=30 direct  m=812648 t=3 p=1 -> ok 3.36s
+[32/1052] id=31 sgx-edmm default m=40640 t=3 p=4 -> ok 10.71s
+[33/1052] id=32 native  m=4063232 t=3 p=4 -> ok 3.31s
+[34/1052] id=33 sgx-edmm default m=812648 t=3 p=1 -> ok 17.22s
+[35/1052] id=34 direct  m=2031616 t=3 p=4 -> ok 2.82s
+[36/1052] id=35 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.31s
+[37/1052] id=36 sgx-edmm default m=7313824 t=2 p=4 -> ok 64.74s
+[38/1052] id=37 sgx-static 8G m=4096 t=3 p=4 -> ok 16.69s
+[39/1052] id=38 native  m=4063232 t=1 p=4 -> ok 1.68s
+[40/1052] id=39 direct  m=2097152 t=3 p=4 -> ok 2.84s
+[41/1052] id=40 direct  m=2097152 t=3 p=4 -> ok 2.87s
+[42/1052] id=41 sgx-edmm default m=4096 t=3 p=4 -> ok 10.44s
+[43/1052] id=42 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.35s
+[44/1052] id=43 direct  m=4875888 t=3 p=4 -> ok 5.07s
+[45/1052] id=44 native  m=2031616 t=3 p=4 -> ok 1.65s
+[46/1052] id=45 sgx-static 4G m=81280 t=3 p=4 -> ok 9.15s
+[47/1052] id=46 sgx-static 8G m=81280 t=3 p=4 -> ok 17.00s
+[48/1052] id=47 sgx-static 4G m=4096 t=3 p=4 -> ok 8.98s
+[49/1052] id=48 direct  m=40640 t=3 p=4 -> ok 1.36s
+[50/1052] id=49 sgx-static 8G m=6907504 t=3 p=4 -> ok 34.87s
+[51/1052] id=50 direct  m=4063232 t=3 p=4 -> ok 4.38s
+[52/1052] id=51 native  m=40640 t=3 p=4 -> ok 0.09s
+[53/1052] id=52 sgx-edmm default m=406336 t=3 p=4 -> ok 13.42s
+[54/1052] id=53 sgx-static 8G m=81268 t=3 p=1 -> ok 16.79s
+[55/1052] id=54 sgx-edmm default m=65536 t=3 p=4 -> ok 10.82s
+[56/1052] id=55 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.27s
+[57/1052] id=56 native  m=81268 t=3 p=1 -> ok 0.25s
+[58/1052] id=57 sgx-static 4G m=812656 t=2 p=4 -> ok 10.85s
+[59/1052] id=58 sgx-edmm default m=81280 t=3 p=4 -> ok 10.98s
+[60/1052] id=59 sgx-edmm default m=8126464 t=3 p=4 -> ok 110.23s
+[61/1052] id=60 direct  m=40640 t=3 p=4 -> ok 1.36s
+[62/1052] id=61 native  m=812648 t=3 p=1 -> ok 2.12s
+[63/1052] id=62 native  m=812656 t=2 p=4 -> ok 0.53s
+[64/1052] id=63 native  m=4875888 t=3 p=4 -> ok 3.97s
+[65/1052] id=64 sgx-static 4G m=19456 t=3 p=4 -> ok 8.97s
+[66/1052] id=65 sgx-edmm default m=65536 t=3 p=4 -> ok 10.77s
+[67/1052] id=66 direct  m=2097152 t=3 p=4 -> ok 2.85s
+[68/1052] id=67 sgx-static 8G m=6501184 t=3 p=4 -> ok 33.77s
+[69/1052] id=68 sgx-edmm default m=4063232 t=2 p=4 -> ok 41.19s
+[70/1052] id=69 sgx-static 8G m=162544 t=3 p=4 -> ok 17.24s
+[71/1052] id=70 sgx-static 8G m=2031616 t=3 p=4 -> ok 21.96s
+[72/1052] id=71 sgx-static 8G m=812648 t=3 p=1 -> ok 20.45s
+[73/1052] id=72 direct  m=81280 t=3 p=4 -> ok 1.39s
+[74/1052] id=73 direct  m=406336 t=3 p=4 -> ok 1.63s
+[75/1052] id=74 native  m=406336 t=3 p=4 -> ok 0.37s
+[76/1052] id=75 sgx-edmm default m=7313824 t=1 p=4 -> ok 63.73s
+[77/1052] id=76 direct  m=2031616 t=3 p=4 -> ok 2.82s
+[78/1052] id=77 sgx-static 4G m=812656 t=3 p=4 -> ok 11.06s
+[79/1052] id=78 sgx-static 4G m=4096 t=3 p=4 -> ok 8.96s
+[80/1052] id=79 direct  m=40640 t=3 p=4 -> ok 1.36s
+[81/1052] id=80 sgx-static 8G m=19456 t=3 p=4 -> ok 16.70s
+[82/1052] id=81 sgx-edmm default m=4063232 t=3 p=4 -> ok 166.95s
+[83/1052] id=82 sgx-edmm default m=812656 t=1 p=4 -> ok 16.02s
+[84/1052] id=83 sgx-static 4G m=812656 t=3 p=4 -> ok 10.99s
+[85/1052] id=84 sgx-edmm default m=8939120 t=1 p=4 -> ok 170.25s
+[86/1052] id=85 direct  m=812656 t=3 p=4 -> ok 1.91s
+[87/1052] id=86 sgx-edmm default m=19456 t=3 p=4 -> ok 10.53s
+[88/1052] id=87 sgx-static 8G m=40640 t=3 p=4 -> ok 16.96s
+[89/1052] id=88 sgx-edmm default m=4875888 t=3 p=4 -> ok 47.76s
+[90/1052] id=89 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.48s
+[91/1052] id=90 sgx-static 4G m=40640 t=3 p=4 -> ok 9.11s
+[92/1052] id=91 sgx-edmm default m=162544 t=3 p=4 -> ok 11.57s
+[93/1052] id=92 sgx-static 8G m=4063232 t=3 p=4 -> ok 43.30s
+[94/1052] id=93 sgx-edmm default m=12189696 t=3 p=4 -> ok 679.81s
+[95/1052] id=94 native  m=4875888 t=3 p=4 -> ok 4.04s
+[96/1052] id=95 sgx-static 8G m=40640 t=3 p=4 -> ok 16.88s
+[97/1052] id=96 direct  m=812648 t=3 p=1 -> ok 3.35s
+[98/1052] id=97 direct  m=81280 t=3 p=4 -> ok 1.38s
+[99/1052] id=98 sgx-static 8G m=812656 t=3 p=4 -> ok 18.66s
+[100/1052] id=99 sgx-static 8G m=6501184 t=3 p=4 -> ok 33.87s
+[101/1052] id=100 sgx-edmm default m=19456 t=3 p=4 -> ok 10.47s
+[102/1052] id=101 direct  m=4063232 t=3 p=4 -> ok 16.61s
+[103/1052] id=102 native  m=406336 t=3 p=4 -> ok 0.38s
+[104/1052] id=103 sgx-static 4G m=162544 t=3 p=4 -> ok 9.43s
+[105/1052] id=104 native  m=4063232 t=3 p=4 -> ok 3.34s
+[106/1052] id=105 sgx-static 4G m=812648 t=3 p=1 -> ok 12.60s
+[107/1052] id=106 direct  m=406336 t=3 p=4 -> ok 1.62s
+[108/1052] id=107 sgx-static 4G m=81268 t=3 p=1 -> ok 9.03s
+[109/1052] id=108 sgx-static 8G m=19456 t=3 p=4 -> ok 16.80s
+[110/1052] id=109 native  m=65536 t=3 p=4 -> ok 0.11s
+[111/1052] id=110 native  m=2031616 t=3 p=4 -> ok 1.62s
+[112/1052] id=111 sgx-edmm default m=812656 t=1 p=4 -> ok 15.99s
+[113/1052] id=112 sgx-static 4G m=162544 t=3 p=4 -> ok 9.34s
+[114/1052] id=113 native  m=4063232 t=3 p=4 -> ok 3.34s
+[115/1052] id=114 native  m=4096 t=3 p=4 -> ok 0.06s
+[116/1052] id=115 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.55s
+[117/1052] id=116 native  m=812656 t=1 p=4 -> ok 0.39s
+[118/1052] id=117 direct  m=812656 t=1 p=4 -> ok 1.61s
+[119/1052] id=118 sgx-static 8G m=812656 t=1 p=4 -> ok 18.56s
+[120/1052] id=119 direct  m=4063232 t=3 p=4 -> ok 4.39s
+[121/1052] id=120 native  m=812656 t=3 p=4 -> ok 0.68s
+[122/1052] id=121 sgx-static 4G m=812656 t=2 p=4 -> ok 10.85s
+[123/1052] id=122 sgx-edmm default m=4875888 t=3 p=4 -> ok 48.02s
+[124/1052] id=123 direct  m=4096 t=3 p=4 -> ok 1.33s
+[125/1052] id=124 native  m=4063232 t=3 p=4 -> ok 3.31s
+[126/1052] id=125 native  m=19456 t=3 p=4 -> ok 0.07s
+[127/1052] id=126 native  m=81268 t=3 p=1 -> ok 0.25s
+[128/1052] id=127 native  m=4063232 t=3 p=1 -> ok 11.26s
+[129/1052] id=128 sgx-static 8G m=2031616 t=3 p=4 -> ok 22.11s
+[130/1052] id=129 sgx-edmm default m=8532800 t=3 p=4 -> ok 167.54s
+[131/1052] id=130 sgx-static 4G m=812656 t=2 p=4 -> ok 10.80s
+[132/1052] id=131 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.26s
+[133/1052] id=132 sgx-static 4G m=812656 t=2 p=4 -> ok 10.82s
+[134/1052] id=133 native  m=4063232 t=2 p=4 -> ok 2.53s
+[135/1052] id=134 sgx-static 4G m=65536 t=3 p=4 -> ok 9.09s
+[136/1052] id=135 sgx-edmm default m=65536 t=3 p=4 -> ok 10.78s
+[137/1052] id=136 sgx-edmm default m=162544 t=3 p=4 -> ok 11.67s
+[138/1052] id=137 sgx-edmm default m=8939120 t=2 p=4 -> ok 193.06s
+[139/1052] id=138 sgx-static 8G m=40640 t=3 p=4 -> ok 16.96s
+[140/1052] id=139 native  m=812656 t=1 p=4 -> ok 0.39s
+[141/1052] id=140 direct  m=812656 t=2 p=4 -> ok 1.76s
+[142/1052] id=141 sgx-static 8G m=4096 t=3 p=4 -> ok 16.76s
+[143/1052] id=142 sgx-static 4G m=812656 t=1 p=4 -> ok 10.59s
+[144/1052] id=143 native  m=4063232 t=1 p=4 -> ok 1.72s
+[145/1052] id=144 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.17s
+[146/1052] id=145 native  m=19456 t=3 p=4 -> ok 0.07s
+[147/1052] id=146 sgx-edmm default m=8939120 t=1 p=4 -> ok 170.34s
+[148/1052] id=147 native  m=162544 t=3 p=4 -> ok 0.18s
+[149/1052] id=148 native  m=812648 t=3 p=1 -> ok 2.15s
+[150/1052] id=149 sgx-static 8G m=406336 t=3 p=4 -> ok 17.77s
+[151/1052] id=150 native  m=4063232 t=2 p=4 -> ok 2.54s
+[152/1052] id=151 native  m=812656 t=1 p=4 -> ok 0.39s
+[153/1052] id=152 direct  m=162544 t=3 p=4 -> ok 1.45s
+[154/1052] id=153 native  m=4063232 t=1 p=4 -> ok 1.73s
+[155/1052] id=154 native  m=65536 t=3 p=4 -> ok 0.10s
+[156/1052] id=155 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.39s
+[157/1052] id=156 sgx-edmm default m=4875888 t=3 p=4 -> ok 47.99s
+[158/1052] id=157 sgx-edmm default m=81268 t=3 p=1 -> ok 9.98s
+[159/1052] id=158 sgx-static 8G m=406336 t=3 p=4 -> ok 17.80s
+[160/1052] id=159 sgx-edmm default m=406336 t=3 p=4 -> ok 13.41s
+[161/1052] id=160 native  m=812656 t=3 p=4 -> ok 0.69s
+[162/1052] id=161 sgx-static 8G m=4063232 t=3 p=1 -> ok 37.20s
+[163/1052] id=162 native  m=4875888 t=3 p=4 -> ok 4.04s
+[164/1052] id=163 sgx-static 8G m=6907504 t=3 p=4 -> ok 34.91s
+[165/1052] id=164 direct  m=812648 t=3 p=1 -> ok 3.36s
+[166/1052] id=165 sgx-static 4G m=812656 t=1 p=4 -> ok 10.65s
+[167/1052] id=166 sgx-edmm default m=40640 t=3 p=4 -> ok 10.65s
+[168/1052] id=167 sgx-static 4G m=406336 t=3 p=4 -> ok 9.99s
+[169/1052] id=168 native  m=40640 t=3 p=4 -> ok 0.09s
+[170/1052] id=169 sgx-edmm default m=40640 t=3 p=4 -> ok 10.66s
+[171/1052] id=170 native  m=4063232 t=1 p=4 -> ok 1.73s
+[172/1052] id=171 sgx-edmm default m=6501184 t=3 p=4 -> ok 60.82s
+[173/1052] id=172 direct  m=812656 t=3 p=4 -> ok 1.91s
+[174/1052] id=173 sgx-static 8G m=162544 t=3 p=4 -> ok 17.16s
+[175/1052] id=174 sgx-edmm default m=812656 t=2 p=4 -> ok 16.19s
+[176/1052] id=175 sgx-static 4G m=19456 t=3 p=4 -> ok 9.06s
+[177/1052] id=176 native  m=19456 t=3 p=4 -> ok 0.07s
+[178/1052] id=177 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.80s
+[179/1052] id=178 native  m=2097152 t=3 p=4 -> ok 1.72s
+[180/1052] id=179 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.37s
+[181/1052] id=180 sgx-edmm default m=406336 t=3 p=4 -> ok 13.48s
+[182/1052] id=181 sgx-static 4G m=40640 t=3 p=4 -> ok 8.99s
+[183/1052] id=182 sgx-static 4G m=65536 t=3 p=4 -> ok 9.11s
+[184/1052] id=183 sgx-edmm default m=65536 t=3 p=4 -> ok 10.87s
+[185/1052] id=184 sgx-static 8G m=406336 t=3 p=4 -> ok 17.86s
+[186/1052] id=185 sgx-static 8G m=81280 t=3 p=4 -> ok 17.17s
+[187/1052] id=186 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.16s
+[188/1052] id=187 sgx-static 8G m=4096 t=3 p=4 -> ok 16.79s
+[189/1052] id=188 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.62s
+[190/1052] id=189 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.13s
+[191/1052] id=190 sgx-static 4G m=812656 t=3 p=4 -> ok 11.04s
+[192/1052] id=191 sgx-edmm default m=8126464 t=2 p=4 -> ok 109.29s
+[193/1052] id=192 sgx-edmm default m=7720144 t=3 p=4 -> ok 70.27s
+[194/1052] id=193 direct  m=81268 t=3 p=1 -> ok 1.50s
+[195/1052] id=194 sgx-static 4G m=812648 t=3 p=1 -> ok 12.46s
+[196/1052] id=195 native  m=4875888 t=3 p=4 -> ok 3.98s
+[197/1052] id=196 sgx-edmm default m=4875888 t=3 p=4 -> ok 47.85s
+[198/1052] id=197 sgx-edmm default m=812648 t=3 p=1 -> ok 17.24s
+[199/1052] id=198 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.30s
+[200/1052] id=199 sgx-static 8G m=162544 t=3 p=4 -> ok 17.26s
+[201/1052] id=200 direct  m=812656 t=2 p=4 -> ok 1.76s
+[202/1052] id=201 sgx-static 4G m=812656 t=2 p=4 -> ok 10.79s
+[203/1052] id=202 native  m=812656 t=1 p=4 -> ok 0.39s
+[204/1052] id=203 native  m=406336 t=3 p=4 -> ok 0.38s
+[205/1052] id=204 sgx-edmm default m=81268 t=3 p=1 -> ok 9.95s
+[206/1052] id=205 direct  m=81280 t=3 p=4 -> ok 1.39s
+[207/1052] id=206 sgx-edmm default m=4875888 t=3 p=4 -> ok 48.00s
+[208/1052] id=207 direct  m=65536 t=3 p=4 -> ok 1.38s
+[209/1052] id=208 sgx-static 8G m=40640 t=3 p=4 -> ok 16.72s
+[210/1052] id=209 sgx-static 8G m=812648 t=3 p=1 -> ok 20.46s
+[211/1052] id=210 sgx-static 4G m=65536 t=3 p=4 -> ok 9.14s
+[212/1052] id=211 native  m=2097152 t=3 p=4 -> ok 1.69s
+[213/1052] id=212 sgx-edmm default m=8126464 t=2 p=4 -> ok 108.97s
+[214/1052] id=213 native  m=81280 t=3 p=4 -> ok 0.12s
+[215/1052] id=214 sgx-static 8G m=7313824 t=3 p=4 -> ok 35.80s
+[216/1052] id=215 sgx-static 8G m=4096 t=3 p=4 -> ok 16.83s
+[217/1052] id=216 direct  m=812656 t=2 p=4 -> ok 1.77s
+[218/1052] id=217 direct  m=4063232 t=2 p=4 -> ok 3.60s
+[219/1052] id=218 direct  m=81268 t=3 p=1 -> ok 1.51s
+[220/1052] id=219 native  m=812656 t=2 p=4 -> ok 0.54s
+[221/1052] id=220 sgx-edmm default m=162544 t=3 p=4 -> ok 11.60s
+[222/1052] id=221 sgx-edmm default m=10158080 t=3 p=4 -> ok 393.41s
+[223/1052] id=222 sgx-static 4G m=40640 t=3 p=4 -> ok 9.08s
+[224/1052] id=223 sgx-edmm default m=81268 t=3 p=1 -> ok 9.97s
+[225/1052] id=224 sgx-edmm default m=812656 t=3 p=4 -> ok 16.58s
+[226/1052] id=225 sgx-static 8G m=812656 t=1 p=4 -> ok 18.44s
+[227/1052] id=226 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.37s
+[228/1052] id=227 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.41s
+[229/1052] id=228 sgx-static 4G m=40640 t=3 p=4 -> ok 9.12s
+[230/1052] id=229 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.41s
+[231/1052] id=230 native  m=4063232 t=3 p=1 -> ok 11.38s
+[232/1052] id=231 sgx-static 8G m=4063232 t=3 p=1 -> ok 36.95s
+[233/1052] id=232 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.52s
+[234/1052] id=233 direct  m=4875888 t=3 p=4 -> ok 5.03s
+[235/1052] id=234 direct  m=4875888 t=3 p=4 -> ok 5.03s
+[236/1052] id=235 sgx-edmm default m=8126464 t=3 p=4 -> ok 110.49s
+[237/1052] id=236 native  m=812656 t=2 p=4 -> ok 0.53s
+[238/1052] id=237 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.59s
+[239/1052] id=238 sgx-static 4G m=81280 t=3 p=4 -> ok 9.17s
+[240/1052] id=239 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.25s
+[241/1052] id=240 sgx-edmm default m=812648 t=3 p=1 -> ok 17.20s
+[242/1052] id=241 sgx-static 8G m=162544 t=3 p=4 -> ok 17.26s
+[243/1052] id=242 sgx-static 8G m=812656 t=1 p=4 -> ok 18.51s
+[244/1052] id=243 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.43s
+[245/1052] id=244 sgx-edmm default m=6501184 t=3 p=4 -> ok 60.57s
+[246/1052] id=245 direct  m=65536 t=3 p=4 -> ok 1.38s
+[247/1052] id=246 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.27s
+[248/1052] id=247 sgx-static 8G m=81280 t=3 p=4 -> ok 16.98s
+[249/1052] id=248 sgx-static 4G m=812656 t=3 p=4 -> ok 10.98s
+[250/1052] id=249 sgx-static 8G m=19456 t=3 p=4 -> ok 16.82s
+[251/1052] id=250 direct  m=4063232 t=3 p=1 -> ok 12.33s
+[252/1052] id=251 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.77s
+[253/1052] id=252 sgx-static 8G m=4063232 t=3 p=4 -> ok 43.23s
+[254/1052] id=253 direct  m=4063232 t=2 p=4 -> ok 3.59s
+[255/1052] id=254 direct  m=812648 t=3 p=1 -> ok 3.36s
+[256/1052] id=255 sgx-edmm default m=812656 t=1 p=4 -> ok 16.04s
+[257/1052] id=256 native  m=4063232 t=3 p=1 -> ok 11.29s
+[258/1052] id=257 native  m=4096 t=3 p=4 -> ok 0.06s
+[259/1052] id=258 native  m=812656 t=3 p=4 -> ok 3.15s
+[260/1052] id=259 native  m=4063232 t=3 p=4 -> ok 3.29s
+[261/1052] id=260 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.64s
+[262/1052] id=261 native  m=19456 t=3 p=4 -> ok 0.07s
+[263/1052] id=262 sgx-edmm default m=7313824 t=1 p=4 -> ok 63.05s
+[264/1052] id=263 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.51s
+[265/1052] id=264 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.50s
+[266/1052] id=265 sgx-static 8G m=7313824 t=1 p=4 -> ok 31.93s
+[267/1052] id=266 direct  m=81268 t=3 p=1 -> ok 1.50s
+[268/1052] id=267 native  m=81268 t=3 p=1 -> ok 0.24s
+[269/1052] id=268 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.04s
+[270/1052] id=269 sgx-edmm default m=812656 t=3 p=4 -> ok 41.50s
+[271/1052] id=270 direct  m=406336 t=3 p=4 -> ok 1.62s
+[272/1052] id=271 direct  m=19456 t=3 p=4 -> ok 1.34s
+[273/1052] id=272 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.40s
+[274/1052] id=273 sgx-static 8G m=81280 t=3 p=4 -> ok 16.94s
+[275/1052] id=274 sgx-static 8G m=7313824 t=3 p=4 -> ok 35.86s
+[276/1052] id=275 direct  m=812656 t=2 p=4 -> ok 1.77s
+[277/1052] id=276 sgx-static 8G m=19456 t=3 p=4 -> ok 16.89s
+[278/1052] id=277 sgx-edmm default m=812656 t=1 p=4 -> ok 16.05s
+[279/1052] id=278 sgx-static 8G m=7313824 t=1 p=4 -> ok 31.88s
+[280/1052] id=279 sgx-static 8G m=4063232 t=3 p=4 -> ok 43.01s
+[281/1052] id=280 sgx-edmm default m=812656 t=3 p=4 -> ok 16.46s
+[282/1052] id=281 sgx-edmm default m=40640 t=3 p=4 -> ok 10.68s
+[283/1052] id=282 sgx-static 8G m=7313824 t=2 p=4 -> ok 34.00s
+[284/1052] id=283 sgx-edmm default m=8532800 t=3 p=4 -> ok 169.45s
+[285/1052] id=284 sgx-edmm default m=7313824 t=1 p=4 -> ok 62.76s
+[286/1052] id=285 sgx-static 8G m=812656 t=1 p=4 -> ok 18.39s
+[287/1052] id=286 sgx-edmm default m=406336 t=3 p=4 -> ok 14.41s
+[288/1052] id=287 native  m=4063232 t=2 p=4 -> ok 2.51s
+[289/1052] id=288 sgx-static 8G m=812656 t=3 p=4 -> ok 21.82s
+[290/1052] id=289 sgx-edmm default m=7313824 t=3 p=4 -> ok 66.79s
+[291/1052] id=290 native  m=65536 t=3 p=4 -> ok 0.11s
+[292/1052] id=291 native  m=162544 t=3 p=4 -> ok 0.18s
+[293/1052] id=292 direct  m=4063232 t=1 p=4 -> ok 2.77s
+[294/1052] id=293 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.58s
+[295/1052] id=294 sgx-edmm default m=7313824 t=1 p=4 -> ok 62.71s
+[296/1052] id=295 sgx-static 4G m=162544 t=3 p=4 -> ok 9.36s
+[297/1052] id=296 native  m=40640 t=3 p=4 -> ok 0.09s
+[298/1052] id=297 direct  m=2097152 t=3 p=4 -> ok 2.87s
+[299/1052] id=298 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.27s
+[300/1052] id=299 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.47s
+[301/1052] id=300 sgx-static 8G m=4096 t=3 p=4 -> ok 16.86s
+[302/1052] id=301 direct  m=4063232 t=3 p=4 -> ok 4.42s
+[303/1052] id=302 sgx-static 8G m=81280 t=3 p=4 -> ok 17.00s
+[304/1052] id=303 sgx-edmm default m=812648 t=3 p=1 -> ok 17.24s
+[305/1052] id=304 native  m=65536 t=3 p=4 -> ok 0.11s
+[306/1052] id=305 native  m=2097152 t=3 p=4 -> ok 1.69s
+[307/1052] id=306 sgx-static 8G m=812656 t=3 p=4 -> ok 21.88s
+[308/1052] id=307 direct  m=406336 t=3 p=4 -> ok 1.62s
+[309/1052] id=308 sgx-static 8G m=162544 t=3 p=4 -> ok 17.19s
+[310/1052] id=309 direct  m=65536 t=3 p=4 -> ok 1.38s
+[311/1052] id=310 sgx-static 8G m=81268 t=3 p=1 -> ok 16.83s
+[312/1052] id=311 sgx-static 4G m=812656 t=2 p=4 -> ok 10.78s
+[313/1052] id=312 native  m=4063232 t=3 p=1 -> ok 11.29s
+[314/1052] id=313 sgx-edmm default m=19456 t=3 p=4 -> ok 10.54s
+[315/1052] id=314 native  m=4875888 t=3 p=4 -> ok 4.04s
+[316/1052] id=315 sgx-edmm default m=4096 t=3 p=4 -> ok 10.35s
+[317/1052] id=316 direct  m=4063232 t=3 p=1 -> ok 12.33s
+[318/1052] id=317 sgx-edmm default m=4096 t=3 p=4 -> ok 10.34s
+[319/1052] id=318 direct  m=4063232 t=3 p=4 -> ok 4.42s
+[320/1052] id=319 sgx-edmm default m=4063232 t=3 p=4 -> ok 167.16s
+[321/1052] id=320 native  m=812648 t=3 p=1 -> ok 2.13s
+[322/1052] id=321 direct  m=81268 t=3 p=1 -> ok 1.50s
+[323/1052] id=322 sgx-static 8G m=6094848 t=3 p=4 -> ok 32.84s
+[324/1052] id=323 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.34s
+[325/1052] id=324 sgx-static 8G m=65536 t=3 p=4 -> ok 17.02s
+[326/1052] id=325 direct  m=81268 t=3 p=1 -> ok 1.50s
+[327/1052] id=326 sgx-static 8G m=40640 t=3 p=4 -> ok 16.85s
+[328/1052] id=327 sgx-static 8G m=4063232 t=3 p=1 -> ok 37.05s
+[329/1052] id=328 sgx-edmm default m=12189696 t=1 p=4 -> ok 355.38s
+[330/1052] id=329 direct  m=812648 t=3 p=1 -> ok 3.38s
+[331/1052] id=330 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.24s
+[332/1052] id=331 sgx-edmm default m=6907504 t=3 p=4 -> ok 63.62s
+[333/1052] id=332 sgx-static 4G m=19456 t=3 p=4 -> ok 9.02s
+[334/1052] id=333 sgx-edmm default m=8939120 t=1 p=4 -> ok 169.86s
+[335/1052] id=334 direct  m=2031616 t=3 p=4 -> ok 2.83s
+[336/1052] id=335 sgx-edmm default m=7313824 t=1 p=4 -> ok 62.77s
+[337/1052] id=336 sgx-static 8G m=6501184 t=3 p=4 -> ok 33.84s
+[338/1052] id=337 sgx-static 8G m=2031616 t=3 p=4 -> ok 22.00s
+[339/1052] id=338 sgx-static 8G m=19456 t=3 p=4 -> ok 16.98s
+[340/1052] id=339 native  m=81280 t=3 p=4 -> ok 0.12s
+[341/1052] id=340 sgx-static 4G m=812648 t=3 p=1 -> ok 12.55s
+[342/1052] id=341 direct  m=4063232 t=1 p=4 -> ok 2.79s
+[343/1052] id=342 sgx-static 4G m=4096 t=3 p=4 -> ok 9.01s
+[344/1052] id=343 native  m=4875888 t=3 p=4 -> ok 4.03s
+[345/1052] id=344 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.15s
+[346/1052] id=345 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.88s
+[347/1052] id=346 native  m=812656 t=2 p=4 -> ok 0.53s
+[348/1052] id=347 native  m=406336 t=3 p=4 -> ok 0.37s
+[349/1052] id=348 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.58s
+[350/1052] id=349 direct  m=4875888 t=3 p=4 -> ok 5.04s
+[351/1052] id=350 direct  m=4063232 t=3 p=4 -> ok 4.40s
+[352/1052] id=351 sgx-edmm default m=81280 t=3 p=4 -> ok 10.95s
+[353/1052] id=352 sgx-edmm default m=40640 t=3 p=4 -> ok 10.62s
+[354/1052] id=353 direct  m=4063232 t=3 p=4 -> ok 4.37s
+[355/1052] id=354 native  m=81268 t=3 p=1 -> ok 0.24s
+[356/1052] id=355 native  m=4063232 t=2 p=4 -> ok 2.50s
+[357/1052] id=356 sgx-static 8G m=162544 t=3 p=4 -> ok 17.17s
+[358/1052] id=357 sgx-edmm default m=8126464 t=1 p=4 -> ok 160.60s
+[359/1052] id=358 native  m=812656 t=3 p=4 -> ok 0.68s
+[360/1052] id=359 direct  m=812656 t=2 p=4 -> ok 1.76s
+[361/1052] id=360 sgx-static 4G m=812656 t=1 p=4 -> ok 10.60s
+[362/1052] id=361 sgx-static 8G m=812656 t=2 p=4 -> ok 18.68s
+[363/1052] id=362 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.33s
+[364/1052] id=363 sgx-edmm default m=4096 t=3 p=4 -> ok 10.39s
+[365/1052] id=364 direct  m=81268 t=3 p=1 -> ok 1.51s
+[366/1052] id=365 native  m=406336 t=3 p=4 -> ok 0.37s
+[367/1052] id=366 sgx-edmm default m=6907504 t=3 p=4 -> ok 63.57s
+[368/1052] id=367 native  m=4063232 t=2 p=4 -> ok 2.53s
+[369/1052] id=368 sgx-edmm default m=7313824 t=2 p=4 -> ok 64.88s
+[370/1052] id=369 native  m=162544 t=3 p=4 -> ok 0.18s
+[371/1052] id=370 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.26s
+[372/1052] id=371 sgx-edmm default m=162544 t=3 p=4 -> ok 11.69s
+[373/1052] id=372 sgx-static 4G m=406336 t=3 p=4 -> ok 9.91s
+[374/1052] id=373 direct  m=162544 t=3 p=4 -> ok 1.45s
+[375/1052] id=374 sgx-static 4G m=65536 t=3 p=4 -> ok 9.15s
+[376/1052] id=375 native  m=4063232 t=3 p=4 -> ok 3.36s
+[377/1052] id=376 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.43s
+[378/1052] id=377 sgx-static 4G m=4096 t=3 p=4 -> ok 8.94s
+[379/1052] id=378 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.26s
+[380/1052] id=379 sgx-edmm default m=8939120 t=3 p=4 -> ok 218.31s
+[381/1052] id=380 sgx-edmm default m=7313824 t=3 p=4 -> ok 66.70s
+[382/1052] id=381 sgx-static 8G m=812648 t=3 p=1 -> ok 20.39s
+[383/1052] id=382 sgx-static 4G m=812656 t=3 p=4 -> ok 14.09s
+[384/1052] id=383 direct  m=812656 t=2 p=4 -> ok 1.76s
+[385/1052] id=384 sgx-edmm default m=81280 t=3 p=4 -> ok 10.98s
+[386/1052] id=385 direct  m=812656 t=1 p=4 -> ok 1.61s
+[387/1052] id=386 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.27s
+[388/1052] id=387 native  m=162544 t=3 p=4 -> ok 0.18s
+[389/1052] id=388 sgx-edmm default m=40640 t=3 p=4 -> ok 10.71s
+[390/1052] id=389 sgx-static 8G m=812656 t=1 p=4 -> ok 18.50s
+[391/1052] id=390 sgx-edmm default m=81268 t=3 p=1 -> ok 10.01s
+[392/1052] id=391 direct  m=4063232 t=3 p=1 -> ok 12.31s
+[393/1052] id=392 sgx-static 4G m=812648 t=3 p=1 -> ok 12.61s
+[394/1052] id=393 sgx-static 4G m=19456 t=3 p=4 -> ok 9.00s
+[395/1052] id=394 sgx-edmm default m=8126464 t=3 p=1 -> ok 246.09s
+[396/1052] id=395 sgx-static 8G m=7313824 t=2 p=4 -> ok 33.79s
+[397/1052] id=396 sgx-static 4G m=812656 t=1 p=4 -> ok 10.63s
+[398/1052] id=397 sgx-static 4G m=406336 t=3 p=4 -> ok 9.97s
+[399/1052] id=398 direct  m=812656 t=1 p=4 -> ok 1.61s
+[400/1052] id=399 sgx-edmm default m=812656 t=3 p=4 -> ok 16.50s
+[401/1052] id=400 native  m=2097152 t=3 p=4 -> ok 1.69s
+[402/1052] id=401 direct  m=4063232 t=2 p=4 -> ok 3.59s
+[403/1052] id=402 direct  m=812648 t=3 p=1 -> ok 3.33s
+[404/1052] id=403 sgx-edmm default m=65536 t=3 p=4 -> ok 10.86s
+[405/1052] id=404 sgx-edmm default m=812656 t=2 p=4 -> ok 16.23s
+[406/1052] id=405 direct  m=2097152 t=3 p=4 -> ok 2.86s
+[407/1052] id=406 direct  m=81280 t=3 p=4 -> ok 1.39s
+[408/1052] id=407 sgx-static 4G m=81268 t=3 p=1 -> ok 9.07s
+[409/1052] id=408 sgx-static 4G m=65536 t=3 p=4 -> ok 9.15s
+[410/1052] id=409 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.32s
+[411/1052] id=410 sgx-static 4G m=19456 t=3 p=4 -> ok 8.96s
+[412/1052] id=411 direct  m=812656 t=3 p=4 -> ok 1.93s
+[413/1052] id=412 sgx-edmm default m=81268 t=3 p=1 -> ok 9.98s
+[414/1052] id=413 direct  m=4063232 t=3 p=4 -> ok 4.40s
+[415/1052] id=414 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.42s
+[416/1052] id=415 sgx-static 8G m=812656 t=1 p=4 -> ok 18.53s
+[417/1052] id=416 sgx-static 4G m=406336 t=3 p=4 -> ok 9.94s
+[418/1052] id=417 direct  m=65536 t=3 p=4 -> ok 1.38s
+[419/1052] id=418 sgx-edmm default m=8939120 t=3 p=4 -> ok 220.43s
+[420/1052] id=419 native  m=812656 t=3 p=4 -> ok 3.19s
+[421/1052] id=420 sgx-edmm default m=162544 t=3 p=4 -> ok 11.54s
+[422/1052] id=421 sgx-edmm default m=812656 t=2 p=4 -> ok 16.23s
+[423/1052] id=422 sgx-static 4G m=812656 t=3 p=4 -> ok 14.10s
+[424/1052] id=423 sgx-edmm default m=19456 t=3 p=4 -> ok 10.49s
+[425/1052] id=424 sgx-static 8G m=812648 t=3 p=1 -> ok 20.28s
+[426/1052] id=425 sgx-edmm default m=812648 t=3 p=1 -> ok 17.29s
+[427/1052] id=426 sgx-static 4G m=81280 t=3 p=4 -> ok 9.15s
+[428/1052] id=427 sgx-edmm default m=4096 t=3 p=4 -> ok 10.41s
+[429/1052] id=428 sgx-edmm default m=8126464 t=3 p=4 -> ok 112.77s
+[430/1052] id=429 native  m=812648 t=3 p=1 -> ok 2.14s
+[431/1052] id=430 direct  m=812656 t=2 p=4 -> ok 1.76s
+[432/1052] id=431 native  m=812656 t=2 p=4 -> ok 0.53s
+[433/1052] id=432 sgx-edmm default m=4063232 t=3 p=4 -> ok 166.68s
+[434/1052] id=433 sgx-edmm default m=812656 t=2 p=4 -> ok 16.35s
+[435/1052] id=434 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.38s
+[436/1052] id=435 direct  m=162544 t=3 p=4 -> ok 1.46s
+[437/1052] id=436 direct  m=162544 t=3 p=4 -> ok 1.45s
+[438/1052] id=437 direct  m=4063232 t=3 p=1 -> ok 12.45s
+[439/1052] id=438 direct  m=4875888 t=3 p=4 -> ok 5.05s
+[440/1052] id=439 direct  m=4063232 t=1 p=4 -> ok 2.78s
+[441/1052] id=440 native  m=2031616 t=3 p=4 -> ok 1.65s
+[442/1052] id=441 native  m=4063232 t=2 p=4 -> ok 2.53s
+[443/1052] id=442 sgx-edmm default m=65536 t=3 p=4 -> ok 10.77s
+[444/1052] id=443 direct  m=4063232 t=1 p=4 -> ok 2.77s
+[445/1052] id=444 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.35s
+[446/1052] id=445 sgx-static 8G m=81280 t=3 p=4 -> ok 17.04s
+[447/1052] id=446 direct  m=81280 t=3 p=4 -> ok 1.39s
+[448/1052] id=447 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.17s
+[449/1052] id=448 sgx-static 8G m=4096 t=3 p=4 -> ok 16.81s
+[450/1052] id=449 sgx-edmm default m=406336 t=3 p=4 -> ok 13.38s
+[451/1052] id=450 direct  m=2097152 t=3 p=4 -> ok 2.87s
+[452/1052] id=451 sgx-edmm default m=12189696 t=2 p=4 -> ok 514.32s
+[453/1052] id=452 direct  m=65536 t=3 p=4 -> ok 1.38s
+[454/1052] id=453 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.45s
+[455/1052] id=454 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.32s
+[456/1052] id=455 sgx-static 8G m=4063232 t=3 p=1 -> ok 37.16s
+[457/1052] id=456 sgx-static 8G m=19456 t=3 p=4 -> ok 16.90s
+[458/1052] id=457 sgx-static 8G m=4063232 t=3 p=1 -> ok 37.11s
+[459/1052] id=458 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.42s
+[460/1052] id=459 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.24s
+[461/1052] id=460 sgx-edmm default m=6501184 t=3 p=4 -> ok 60.92s
+[462/1052] id=461 sgx-edmm default m=7720144 t=3 p=4 -> ok 69.89s
+[463/1052] id=462 sgx-static 8G m=7313824 t=3 p=4 -> ok 36.10s
+[464/1052] id=463 direct  m=4096 t=3 p=4 -> ok 1.33s
+[465/1052] id=464 sgx-static 4G m=19456 t=3 p=4 -> ok 9.02s
+[466/1052] id=465 native  m=4063232 t=3 p=4 -> ok 3.33s
+[467/1052] id=466 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.48s
+[468/1052] id=467 sgx-static 8G m=4096 t=3 p=4 -> ok 16.91s
+[469/1052] id=468 direct  m=4063232 t=3 p=4 -> ok 4.39s
+[470/1052] id=469 sgx-static 8G m=65536 t=3 p=4 -> ok 16.99s
+[471/1052] id=470 sgx-edmm default m=8126464 t=2 p=4 -> ok 109.04s
+[472/1052] id=471 sgx-static 8G m=40640 t=3 p=4 -> ok 16.74s
+[473/1052] id=472 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.48s
+[474/1052] id=473 sgx-static 8G m=406336 t=3 p=4 -> ok 17.77s
+[475/1052] id=474 direct  m=19456 t=3 p=4 -> ok 1.35s
+[476/1052] id=475 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.64s
+[477/1052] id=476 sgx-static 4G m=65536 t=3 p=4 -> ok 9.08s
+[478/1052] id=477 direct  m=4875888 t=3 p=4 -> ok 5.07s
+[479/1052] id=478 native  m=4875888 t=3 p=4 -> ok 4.03s
+[480/1052] id=479 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.12s
+[481/1052] id=480 sgx-static 8G m=19456 t=3 p=4 -> ok 16.82s
+[482/1052] id=481 sgx-static 4G m=812648 t=3 p=1 -> ok 12.48s
+[483/1052] id=482 native  m=162544 t=3 p=4 -> ok 0.19s
+[484/1052] id=483 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.54s
+[485/1052] id=484 sgx-static 8G m=81280 t=3 p=4 -> ok 16.90s
+[486/1052] id=485 sgx-edmm default m=7313824 t=2 p=4 -> ok 64.78s
+[487/1052] id=486 native  m=812648 t=3 p=1 -> ok 2.16s
+[488/1052] id=487 sgx-edmm default m=812656 t=1 p=4 -> ok 16.03s
+[489/1052] id=488 native  m=162544 t=3 p=4 -> ok 0.18s
+[490/1052] id=489 sgx-static 4G m=65536 t=3 p=4 -> ok 9.09s
+[491/1052] id=490 sgx-static 4G m=81268 t=3 p=1 -> ok 9.03s
+[492/1052] id=491 sgx-static 8G m=7313824 t=2 p=4 -> ok 33.87s
+[493/1052] id=492 native  m=19456 t=3 p=4 -> ok 0.07s
+[494/1052] id=493 native  m=4063232 t=1 p=4 -> ok 1.71s
+[495/1052] id=494 native  m=812656 t=3 p=4 -> ok 0.68s
+[496/1052] id=495 sgx-edmm default m=12189696 t=3 p=4 -> ok 673.92s
+[497/1052] id=496 sgx-static 4G m=812656 t=1 p=4 -> ok 10.60s
+[498/1052] id=497 sgx-edmm default m=8939120 t=2 p=4 -> ok 192.81s
+[499/1052] id=498 sgx-static 4G m=81280 t=3 p=4 -> ok 9.14s
+[500/1052] id=499 sgx-static 4G m=812656 t=1 p=4 -> ok 10.61s
+[501/1052] id=500 native  m=2031616 t=3 p=4 -> ok 1.66s
+[502/1052] id=501 direct  m=812656 t=1 p=4 -> ok 1.61s
+[503/1052] id=502 native  m=4063232 t=3 p=1 -> ok 11.46s
+[504/1052] id=503 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.55s
+[505/1052] id=504 direct  m=812648 t=3 p=1 -> ok 3.37s
+[506/1052] id=505 sgx-static 8G m=7313824 t=1 p=4 -> ok 31.90s
+[507/1052] id=506 sgx-edmm default m=8126464 t=2 p=4 -> ok 108.41s
+[508/1052] id=507 sgx-edmm default m=812648 t=3 p=1 -> ok 17.15s
+[509/1052] id=508 sgx-static 8G m=406336 t=3 p=4 -> ok 17.79s
+[510/1052] id=509 direct  m=4063232 t=2 p=4 -> ok 3.62s
+[511/1052] id=510 direct  m=406336 t=3 p=4 -> ok 1.62s
+[512/1052] id=511 direct  m=812648 t=3 p=1 -> ok 3.35s
+[513/1052] id=512 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.43s
+[514/1052] id=513 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.50s
+[515/1052] id=514 sgx-static 8G m=812656 t=2 p=4 -> ok 18.53s
+[516/1052] id=515 sgx-static 4G m=812648 t=3 p=1 -> ok 12.57s
+[517/1052] id=516 native  m=4063232 t=3 p=4 -> ok 3.34s
+[518/1052] id=517 sgx-static 8G m=406336 t=3 p=4 -> ok 17.76s
+[519/1052] id=518 sgx-edmm default m=19456 t=3 p=4 -> ok 10.49s
+[520/1052] id=519 native  m=4063232 t=2 p=4 -> ok 2.53s
+[521/1052] id=520 native  m=4063232 t=1 p=4 -> ok 1.71s
+[522/1052] id=521 native  m=4096 t=3 p=4 -> ok 0.06s
+[523/1052] id=522 sgx-edmm default m=6094848 t=3 p=4 -> ok 57.25s
+[524/1052] id=523 native  m=812656 t=2 p=4 -> ok 0.53s
+[525/1052] id=524 sgx-edmm default m=162544 t=3 p=4 -> ok 11.61s
+[526/1052] id=525 direct  m=65536 t=3 p=4 -> ok 1.38s
+[527/1052] id=526 sgx-edmm default m=8126464 t=1 p=4 -> ok 160.32s
+[528/1052] id=527 native  m=2031616 t=3 p=4 -> ok 1.65s
+[529/1052] id=528 sgx-static 8G m=162544 t=3 p=4 -> ok 17.26s
+[530/1052] id=529 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.87s
+[531/1052] id=530 sgx-edmm default m=12189696 t=1 p=4 -> ok 352.77s
+[532/1052] id=531 direct  m=2031616 t=3 p=4 -> ok 2.81s
+[533/1052] id=532 native  m=4096 t=3 p=4 -> ok 0.06s
+[534/1052] id=533 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.34s
+[535/1052] id=534 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.15s
+[536/1052] id=535 direct  m=65536 t=3 p=4 -> ok 1.38s
+[537/1052] id=536 sgx-static 8G m=81268 t=3 p=1 -> ok 16.82s
+[538/1052] id=537 native  m=81280 t=3 p=4 -> ok 0.12s
+[539/1052] id=538 sgx-static 8G m=7313824 t=3 p=4 -> ok 35.91s
+[540/1052] id=539 native  m=4063232 t=2 p=4 -> ok 2.53s
+[541/1052] id=540 sgx-edmm default m=812648 t=3 p=1 -> ok 17.24s
+[542/1052] id=541 native  m=81280 t=3 p=4 -> ok 0.12s
+[543/1052] id=542 sgx-edmm default m=81280 t=3 p=4 -> ok 10.90s
+[544/1052] id=543 sgx-edmm default m=19456 t=3 p=4 -> ok 10.51s
+[545/1052] id=544 direct  m=4063232 t=1 p=4 -> ok 2.77s
+[546/1052] id=545 direct  m=40640 t=3 p=4 -> ok 1.36s
+[547/1052] id=546 sgx-static 4G m=40640 t=3 p=4 -> ok 9.05s
+[548/1052] id=547 native  m=65536 t=3 p=4 -> ok 0.11s
+[549/1052] id=548 sgx-edmm default m=812656 t=2 p=4 -> ok 16.32s
+[550/1052] id=549 direct  m=2097152 t=3 p=4 -> ok 2.85s
+[551/1052] id=550 sgx-static 4G m=4096 t=3 p=4 -> ok 8.96s
+[552/1052] id=551 native  m=812656 t=1 p=4 -> ok 0.39s
+[553/1052] id=552 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.21s
+[554/1052] id=553 direct  m=4063232 t=3 p=1 -> ok 12.34s
+[555/1052] id=554 sgx-static 8G m=812656 t=3 p=4 -> ok 18.81s
+[556/1052] id=555 direct  m=81268 t=3 p=1 -> ok 1.50s
+[557/1052] id=556 sgx-static 8G m=812648 t=3 p=1 -> ok 20.41s
+[558/1052] id=557 native  m=40640 t=3 p=4 -> ok 0.09s
+[559/1052] id=558 sgx-static 8G m=2031616 t=3 p=4 -> ok 21.94s
+[560/1052] id=559 sgx-edmm default m=812656 t=1 p=4 -> ok 15.98s
+[561/1052] id=560 direct  m=812656 t=1 p=4 -> ok 1.61s
+[562/1052] id=561 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.24s
+[563/1052] id=562 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.35s
+[564/1052] id=563 sgx-edmm default m=8939120 t=3 p=4 -> ok 219.36s
+[565/1052] id=564 sgx-edmm default m=812656 t=2 p=4 -> ok 16.27s
+[566/1052] id=565 direct  m=40640 t=3 p=4 -> ok 1.36s
+[567/1052] id=566 sgx-edmm default m=8939120 t=3 p=4 -> ok 219.50s
+[568/1052] id=567 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.22s
+[569/1052] id=568 sgx-edmm default m=812656 t=3 p=4 -> ok 16.44s
+[570/1052] id=569 sgx-static 8G m=6094848 t=3 p=4 -> ok 32.69s
+[571/1052] id=570 direct  m=4063232 t=1 p=4 -> ok 2.78s
+[572/1052] id=571 native  m=4875888 t=3 p=4 -> ok 4.02s
+[573/1052] id=572 sgx-edmm default m=6094848 t=3 p=4 -> ok 57.68s
+[574/1052] id=573 native  m=81280 t=3 p=4 -> ok 0.12s
+[575/1052] id=574 sgx-edmm default m=812656 t=2 p=4 -> ok 16.24s
+[576/1052] id=575 native  m=812648 t=3 p=1 -> ok 2.15s
+[577/1052] id=576 sgx-static 8G m=812656 t=3 p=4 -> ok 18.84s
+[578/1052] id=577 sgx-edmm default m=406336 t=3 p=4 -> ok 13.46s
+[579/1052] id=578 native  m=4096 t=3 p=4 -> ok 0.06s
+[580/1052] id=579 native  m=812656 t=3 p=4 -> ok 3.17s
+[581/1052] id=580 sgx-static 4G m=40640 t=3 p=4 -> ok 9.02s
+[582/1052] id=581 sgx-static 8G m=2031616 t=3 p=4 -> ok 22.05s
+[583/1052] id=582 direct  m=162544 t=3 p=4 -> ok 1.45s
+[584/1052] id=583 sgx-edmm default m=812656 t=3 p=4 -> ok 16.45s
+[585/1052] id=584 sgx-edmm default m=8126464 t=3 p=1 -> ok 245.92s
+[586/1052] id=585 direct  m=81268 t=3 p=1 -> ok 1.50s
+[587/1052] id=586 native  m=81268 t=3 p=1 -> ok 0.24s
+[588/1052] id=587 native  m=812656 t=2 p=4 -> ok 0.53s
+[589/1052] id=588 sgx-static 4G m=812648 t=3 p=1 -> ok 12.55s
+[590/1052] id=589 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.39s
+[591/1052] id=590 direct  m=81268 t=3 p=1 -> ok 1.50s
+[592/1052] id=591 sgx-static 8G m=4063232 t=3 p=1 -> ok 37.08s
+[593/1052] id=592 sgx-edmm default m=40640 t=3 p=4 -> ok 10.70s
+[594/1052] id=593 sgx-static 4G m=81280 t=3 p=4 -> ok 9.17s
+[595/1052] id=594 sgx-edmm default m=4875888 t=3 p=4 -> ok 47.94s
+[596/1052] id=595 sgx-static 4G m=812656 t=3 p=4 -> ok 11.06s
+[597/1052] id=596 sgx-static 8G m=812656 t=3 p=4 -> ok 18.83s
+[598/1052] id=597 sgx-static 8G m=7313824 t=1 p=4 -> ok 31.85s
+[599/1052] id=598 sgx-static 4G m=19456 t=3 p=4 -> ok 8.90s
+[600/1052] id=599 sgx-edmm default m=812656 t=3 p=4 -> ok 41.58s
+[601/1052] id=600 sgx-static 4G m=406336 t=3 p=4 -> ok 10.02s
+[602/1052] id=601 sgx-static 4G m=81280 t=3 p=4 -> ok 9.17s
+[603/1052] id=602 direct  m=4063232 t=3 p=4 -> ok 4.38s
+[604/1052] id=603 direct  m=4096 t=3 p=4 -> ok 1.33s
+[605/1052] id=604 sgx-static 8G m=40640 t=3 p=4 -> ok 16.96s
+[606/1052] id=605 sgx-edmm default m=812656 t=2 p=4 -> ok 16.17s
+[607/1052] id=606 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.80s
+[608/1052] id=607 direct  m=812656 t=3 p=4 -> ok 4.28s
+[609/1052] id=608 sgx-static 4G m=40640 t=3 p=4 -> ok 9.08s
+[610/1052] id=609 direct  m=2097152 t=3 p=4 -> ok 2.87s
+[611/1052] id=610 native  m=4096 t=3 p=4 -> ok 0.06s
+[612/1052] id=611 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.41s
+[613/1052] id=612 direct  m=812656 t=1 p=4 -> ok 1.61s
+[614/1052] id=613 direct  m=406336 t=3 p=4 -> ok 1.63s
+[615/1052] id=614 direct  m=81280 t=3 p=4 -> ok 1.39s
+[616/1052] id=615 sgx-static 4G m=40640 t=3 p=4 -> ok 9.10s
+[617/1052] id=616 sgx-edmm default m=12189696 t=1 p=4 -> ok 350.94s
+[618/1052] id=617 sgx-edmm default m=4063232 t=3 p=4 -> ok 42.03s
+[619/1052] id=618 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.09s
+[620/1052] id=619 sgx-static 8G m=81268 t=3 p=1 -> ok 16.87s
+[621/1052] id=620 native  m=162544 t=3 p=4 -> ok 0.18s
+[622/1052] id=621 sgx-static 4G m=406336 t=3 p=4 -> ok 9.99s
+[623/1052] id=622 direct  m=812656 t=3 p=4 -> ok 1.91s
+[624/1052] id=623 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.95s
+[625/1052] id=624 sgx-static 8G m=40640 t=3 p=4 -> ok 17.01s
+[626/1052] id=625 direct  m=162544 t=3 p=4 -> ok 1.45s
+[627/1052] id=626 direct  m=4063232 t=2 p=4 -> ok 3.58s
+[628/1052] id=627 sgx-static 8G m=81268 t=3 p=1 -> ok 16.79s
+[629/1052] id=628 direct  m=4096 t=3 p=4 -> ok 1.33s
+[630/1052] id=629 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.41s
+[631/1052] id=630 sgx-static 8G m=812648 t=3 p=1 -> ok 20.41s
+[632/1052] id=631 direct  m=162544 t=3 p=4 -> ok 1.45s
+[633/1052] id=632 sgx-static 8G m=65536 t=3 p=4 -> ok 16.99s
+[634/1052] id=633 native  m=812656 t=1 p=4 -> ok 0.38s
+[635/1052] id=634 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.97s
+[636/1052] id=635 native  m=812648 t=3 p=1 -> ok 2.14s
+[637/1052] id=636 direct  m=81280 t=3 p=4 -> ok 1.39s
+[638/1052] id=637 native  m=4096 t=3 p=4 -> ok 0.06s
+[639/1052] id=638 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.34s
+[640/1052] id=639 sgx-static 8G m=812648 t=3 p=1 -> ok 20.37s
+[641/1052] id=640 direct  m=812656 t=3 p=4 -> ok 4.27s
+[642/1052] id=641 sgx-edmm default m=12189696 t=3 p=4 -> ok 685.06s
+[643/1052] id=642 sgx-edmm default m=12189696 t=2 p=4 -> ok 516.23s
+[644/1052] id=643 native  m=4063232 t=3 p=1 -> ok 11.44s
+[645/1052] id=644 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.20s
+[646/1052] id=645 sgx-static 8G m=65536 t=3 p=4 -> ok 16.85s
+[647/1052] id=646 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.41s
+[648/1052] id=647 sgx-edmm default m=4875888 t=3 p=4 -> ok 48.00s
+[649/1052] id=648 direct  m=4096 t=3 p=4 -> ok 1.33s
+[650/1052] id=649 native  m=2031616 t=3 p=4 -> ok 1.62s
+[651/1052] id=650 native  m=4096 t=3 p=4 -> ok 0.06s
+[652/1052] id=651 sgx-static 8G m=406336 t=3 p=4 -> ok 17.78s
+[653/1052] id=652 sgx-edmm default m=65536 t=3 p=4 -> ok 10.83s
+[654/1052] id=653 direct  m=65536 t=3 p=4 -> ok 1.38s
+[655/1052] id=654 sgx-static 8G m=812656 t=3 p=4 -> ok 21.88s
+[656/1052] id=655 native  m=40640 t=3 p=4 -> ok 0.09s
+[657/1052] id=656 sgx-static 8G m=65536 t=3 p=4 -> ok 16.85s
+[658/1052] id=657 direct  m=4875888 t=3 p=4 -> ok 4.99s
+[659/1052] id=658 direct  m=406336 t=3 p=4 -> ok 1.61s
+[660/1052] id=659 direct  m=65536 t=3 p=4 -> ok 1.37s
+[661/1052] id=660 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.29s
+[662/1052] id=661 direct  m=4063232 t=3 p=4 -> ok 4.39s
+[663/1052] id=662 sgx-static 4G m=406336 t=3 p=4 -> ok 10.01s
+[664/1052] id=663 sgx-edmm default m=19456 t=3 p=4 -> ok 10.51s
+[665/1052] id=664 direct  m=2031616 t=3 p=4 -> ok 2.80s
+[666/1052] id=665 sgx-static 4G m=406336 t=3 p=4 -> ok 9.97s
+[667/1052] id=666 native  m=4063232 t=3 p=1 -> ok 11.31s
+[668/1052] id=667 sgx-static 4G m=162544 t=3 p=4 -> ok 9.37s
+[669/1052] id=668 sgx-edmm default m=406336 t=3 p=4 -> ok 13.35s
+[670/1052] id=669 sgx-edmm default m=162544 t=3 p=4 -> ok 11.53s
+[671/1052] id=670 direct  m=19456 t=3 p=4 -> ok 1.34s
+[672/1052] id=671 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.63s
+[673/1052] id=672 sgx-edmm default m=812656 t=2 p=4 -> ok 16.24s
+[674/1052] id=673 sgx-edmm default m=40640 t=3 p=4 -> ok 10.67s
+[675/1052] id=674 native  m=40640 t=3 p=4 -> ok 0.08s
+[676/1052] id=675 sgx-edmm default m=7720144 t=3 p=4 -> ok 70.44s
+[677/1052] id=676 direct  m=4096 t=3 p=4 -> ok 1.33s
+[678/1052] id=677 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.45s
+[679/1052] id=678 sgx-static 8G m=81268 t=3 p=1 -> ok 16.76s
+[680/1052] id=679 direct  m=4875888 t=3 p=4 -> ok 5.04s
+[681/1052] id=680 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.26s
+[682/1052] id=681 native  m=4063232 t=3 p=1 -> ok 11.14s
+[683/1052] id=682 direct  m=812648 t=3 p=1 -> ok 3.30s
+[684/1052] id=683 native  m=4063232 t=3 p=4 -> ok 16.23s
+[685/1052] id=684 sgx-static 4G m=4096 t=3 p=4 -> ok 9.01s
+[686/1052] id=685 sgx-edmm default m=812648 t=3 p=1 -> ok 17.29s
+[687/1052] id=686 native  m=812656 t=1 p=4 -> ok 0.37s
+[688/1052] id=687 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.92s
+[689/1052] id=688 sgx-edmm default m=81268 t=3 p=1 -> ok 10.00s
+[690/1052] id=689 native  m=81280 t=3 p=4 -> ok 0.11s
+[691/1052] id=690 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.21s
+[692/1052] id=691 sgx-edmm default m=162544 t=3 p=4 -> ok 11.53s
+[693/1052] id=692 sgx-static 4G m=81280 t=3 p=4 -> ok 9.14s
+[694/1052] id=693 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.42s
+[695/1052] id=694 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.72s
+[696/1052] id=695 sgx-edmm default m=7313824 t=2 p=4 -> ok 64.62s
+[697/1052] id=696 native  m=2097152 t=3 p=4 -> ok 1.69s
+[698/1052] id=697 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.40s
+[699/1052] id=698 sgx-edmm default m=81280 t=3 p=4 -> ok 10.98s
+[700/1052] id=699 native  m=65536 t=3 p=4 -> ok 0.10s
+[701/1052] id=700 native  m=4063232 t=3 p=4 -> ok 3.27s
+[702/1052] id=701 sgx-static 8G m=4063232 t=3 p=1 -> ok 37.23s
+[703/1052] id=702 direct  m=812656 t=2 p=4 -> ok 1.75s
+[704/1052] id=703 direct  m=19456 t=3 p=4 -> ok 1.34s
+[705/1052] id=704 direct  m=4096 t=3 p=4 -> ok 1.33s
+[706/1052] id=705 native  m=812656 t=3 p=4 -> ok 0.66s
+[707/1052] id=706 direct  m=19456 t=3 p=4 -> ok 1.34s
+[708/1052] id=707 native  m=812656 t=3 p=4 -> ok 0.66s
+[709/1052] id=708 direct  m=4063232 t=2 p=4 -> ok 3.55s
+[710/1052] id=709 native  m=81268 t=3 p=1 -> ok 0.24s
+[711/1052] id=710 sgx-static 8G m=812656 t=3 p=4 -> ok 18.88s
+[712/1052] id=711 sgx-static 4G m=81268 t=3 p=1 -> ok 9.05s
+[713/1052] id=712 native  m=65536 t=3 p=4 -> ok 0.10s
+[714/1052] id=713 direct  m=4063232 t=3 p=1 -> ok 12.32s
+[715/1052] id=714 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.22s
+[716/1052] id=715 direct  m=4063232 t=1 p=4 -> ok 2.76s
+[717/1052] id=716 direct  m=2031616 t=3 p=4 -> ok 2.79s
+[718/1052] id=717 sgx-static 8G m=81268 t=3 p=1 -> ok 16.87s
+[719/1052] id=718 sgx-edmm default m=8126464 t=2 p=4 -> ok 108.77s
+[720/1052] id=719 sgx-static 8G m=2031616 t=3 p=4 -> ok 22.09s
+[721/1052] id=720 sgx-edmm default m=4063232 t=3 p=1 -> ok 50.44s
+[722/1052] id=721 native  m=4063232 t=3 p=1 -> ok 11.39s
+[723/1052] id=722 sgx-edmm default m=40640 t=3 p=4 -> ok 10.63s
+[724/1052] id=723 sgx-static 8G m=812656 t=2 p=4 -> ok 18.73s
+[725/1052] id=724 sgx-edmm default m=8126464 t=3 p=1 -> ok 246.15s
+[726/1052] id=725 native  m=2031616 t=3 p=4 -> ok 1.63s
+[727/1052] id=726 sgx-edmm default m=4096 t=3 p=4 -> ok 10.39s
+[728/1052] id=727 sgx-edmm default m=7313824 t=3 p=4 -> ok 66.72s
+[729/1052] id=728 sgx-static 4G m=65536 t=3 p=4 -> ok 9.15s
+[730/1052] id=729 sgx-edmm default m=7720144 t=3 p=4 -> ok 69.88s
+[731/1052] id=730 sgx-static 8G m=6907504 t=3 p=4 -> ok 34.66s
+[732/1052] id=731 sgx-edmm default m=812648 t=3 p=1 -> ok 17.34s
+[733/1052] id=732 sgx-static 8G m=812656 t=2 p=4 -> ok 18.56s
+[734/1052] id=733 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.27s
+[735/1052] id=734 direct  m=812656 t=3 p=4 -> ok 1.90s
+[736/1052] id=735 direct  m=40640 t=3 p=4 -> ok 1.36s
+[737/1052] id=736 direct  m=81280 t=3 p=4 -> ok 1.38s
+[738/1052] id=737 direct  m=4063232 t=3 p=4 -> ok 16.58s
+[739/1052] id=738 direct  m=4063232 t=3 p=1 -> ok 12.26s
+[740/1052] id=739 sgx-edmm default m=812656 t=2 p=4 -> ok 16.37s
+[741/1052] id=740 direct  m=4063232 t=2 p=4 -> ok 3.53s
+[742/1052] id=741 sgx-edmm default m=812656 t=1 p=4 -> ok 16.06s
+[743/1052] id=742 sgx-static 4G m=81268 t=3 p=1 -> ok 9.07s
+[744/1052] id=743 sgx-static 4G m=19456 t=3 p=4 -> ok 9.08s
+[745/1052] id=744 sgx-edmm default m=4096 t=3 p=4 -> ok 10.39s
+[746/1052] id=745 native  m=812656 t=2 p=4 -> ok 0.52s
+[747/1052] id=746 sgx-static 8G m=2031616 t=3 p=4 -> ok 22.10s
+[748/1052] id=747 sgx-edmm default m=12189696 t=1 p=4 -> ok 356.77s
+[749/1052] id=748 sgx-static 8G m=812656 t=1 p=4 -> ok 18.42s
+[750/1052] id=749 sgx-static 8G m=65536 t=3 p=4 -> ok 16.99s
+[751/1052] id=750 direct  m=812656 t=1 p=4 -> ok 1.59s
+[752/1052] id=751 sgx-static 8G m=4096 t=3 p=4 -> ok 16.92s
+[753/1052] id=752 sgx-edmm default m=812656 t=3 p=4 -> ok 16.46s
+[754/1052] id=753 sgx-static 4G m=4096 t=3 p=4 -> ok 9.02s
+[755/1052] id=754 sgx-static 8G m=81280 t=3 p=4 -> ok 16.98s
+[756/1052] id=755 native  m=2097152 t=3 p=4 -> ok 1.68s
+[757/1052] id=756 native  m=162544 t=3 p=4 -> ok 0.17s
+[758/1052] id=757 sgx-static 4G m=812656 t=2 p=4 -> ok 10.76s
+[759/1052] id=758 sgx-edmm default m=19456 t=3 p=4 -> ok 10.50s
+[760/1052] id=759 sgx-static 4G m=162544 t=3 p=4 -> ok 9.36s
+[761/1052] id=760 sgx-static 4G m=81280 t=3 p=4 -> ok 9.18s
+[762/1052] id=761 sgx-static 8G m=812656 t=3 p=4 -> ok 18.79s
+[763/1052] id=762 sgx-edmm default m=8532800 t=3 p=4 -> ok 168.15s
+[764/1052] id=763 native  m=812656 t=3 p=4 -> ok 0.67s
+[765/1052] id=764 sgx-edmm default m=81268 t=3 p=1 -> ok 9.97s
+[766/1052] id=765 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.48s
+[767/1052] id=766 sgx-static 4G m=812656 t=2 p=4 -> ok 10.79s
+[768/1052] id=767 sgx-edmm default m=4875888 t=3 p=4 -> ok 47.80s
+[769/1052] id=768 sgx-edmm default m=6907504 t=3 p=4 -> ok 63.80s
+[770/1052] id=769 sgx-edmm default m=7313824 t=3 p=4 -> ok 66.98s
+[771/1052] id=770 sgx-edmm default m=4096 t=3 p=4 -> ok 10.33s
+[772/1052] id=771 direct  m=40640 t=3 p=4 -> ok 1.35s
+[773/1052] id=772 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.01s
+[774/1052] id=773 sgx-edmm default m=12189696 t=3 p=4 -> ok 678.35s
+[775/1052] id=774 sgx-static 4G m=81280 t=3 p=4 -> ok 9.23s
+[776/1052] id=775 sgx-static 4G m=812656 t=3 p=4 -> ok 14.08s
+[777/1052] id=776 sgx-edmm default m=81280 t=3 p=4 -> ok 10.92s
+[778/1052] id=777 sgx-static 8G m=812656 t=2 p=4 -> ok 18.59s
+[779/1052] id=778 direct  m=812656 t=3 p=4 -> ok 1.90s
+[780/1052] id=779 sgx-static 4G m=812656 t=3 p=4 -> ok 11.00s
+[781/1052] id=780 sgx-static 8G m=812656 t=3 p=4 -> ok 18.91s
+[782/1052] id=781 direct  m=4875888 t=3 p=4 -> ok 5.01s
+[783/1052] id=782 sgx-static 4G m=81268 t=3 p=1 -> ok 9.01s
+[784/1052] id=783 sgx-static 4G m=162544 t=3 p=4 -> ok 9.32s
+[785/1052] id=784 direct  m=4875888 t=3 p=4 -> ok 5.01s
+[786/1052] id=785 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.27s
+[787/1052] id=786 sgx-static 8G m=812656 t=1 p=4 -> ok 18.59s
+[788/1052] id=787 sgx-edmm default m=12189696 t=2 p=4 -> ok 516.30s
+[789/1052] id=788 sgx-edmm default m=162544 t=3 p=4 -> ok 11.52s
+[790/1052] id=789 sgx-edmm default m=8126464 t=1 p=4 -> ok 160.28s
+[791/1052] id=790 sgx-edmm default m=8939120 t=1 p=4 -> ok 168.66s
+[792/1052] id=791 native  m=812656 t=1 p=4 -> ok 0.37s
+[793/1052] id=792 native  m=812648 t=3 p=1 -> ok 2.13s
+[794/1052] id=793 sgx-edmm default m=812648 t=3 p=1 -> ok 17.29s
+[795/1052] id=794 sgx-static 4G m=406336 t=3 p=4 -> ok 9.96s
+[796/1052] id=795 sgx-static 8G m=65536 t=3 p=4 -> ok 17.00s
+[797/1052] id=796 sgx-static 4G m=19456 t=3 p=4 -> ok 8.95s
+[798/1052] id=797 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.42s
+[799/1052] id=798 direct  m=65536 t=3 p=4 -> ok 1.38s
+[800/1052] id=799 sgx-edmm default m=406336 t=3 p=4 -> ok 13.57s
+[801/1052] id=800 native  m=406336 t=3 p=4 -> ok 0.36s
+[802/1052] id=801 native  m=812656 t=1 p=4 -> ok 0.37s
+[803/1052] id=802 sgx-static 8G m=6907504 t=3 p=4 -> ok 34.88s
+[804/1052] id=803 sgx-edmm default m=8939120 t=2 p=4 -> ok 193.73s
+[805/1052] id=804 native  m=406336 t=3 p=4 -> ok 0.37s
+[806/1052] id=805 native  m=65536 t=3 p=4 -> ok 0.10s
+[807/1052] id=806 sgx-edmm default m=8532800 t=3 p=4 -> ok 168.55s
+[808/1052] id=807 sgx-static 8G m=812656 t=3 p=4 -> ok 18.81s
+[809/1052] id=808 sgx-static 8G m=7313824 t=1 p=4 -> ok 32.00s
+[810/1052] id=809 sgx-edmm default m=6094848 t=3 p=4 -> ok 58.50s
+[811/1052] id=810 sgx-static 8G m=6907504 t=3 p=4 -> ok 34.70s
+[812/1052] id=811 sgx-static 8G m=7313824 t=2 p=4 -> ok 33.99s
+[813/1052] id=812 direct  m=19456 t=3 p=4 -> ok 1.34s
+[814/1052] id=813 native  m=4063232 t=1 p=4 -> ok 1.72s
+[815/1052] id=814 sgx-static 8G m=162544 t=3 p=4 -> ok 17.19s
+[816/1052] id=815 sgx-static 4G m=162544 t=3 p=4 -> ok 9.36s
+[817/1052] id=816 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.20s
+[818/1052] id=817 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.51s
+[819/1052] id=818 native  m=2097152 t=3 p=4 -> ok 1.68s
+[820/1052] id=819 sgx-static 4G m=812656 t=1 p=4 -> ok 10.58s
+[821/1052] id=820 sgx-static 4G m=162544 t=3 p=4 -> ok 9.31s
+[822/1052] id=821 sgx-edmm default m=7313824 t=2 p=4 -> ok 64.88s
+[823/1052] id=822 sgx-static 8G m=81268 t=3 p=1 -> ok 16.89s
+[824/1052] id=823 sgx-edmm default m=8126464 t=1 p=4 -> ok 160.71s
+[825/1052] id=824 native  m=40640 t=3 p=4 -> ok 0.09s
+[826/1052] id=825 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.95s
+[827/1052] id=826 sgx-edmm default m=19456 t=3 p=4 -> ok 10.47s
+[828/1052] id=827 sgx-static 8G m=812656 t=1 p=4 -> ok 18.48s
+[829/1052] id=828 native  m=81280 t=3 p=4 -> ok 0.12s
+[830/1052] id=829 sgx-edmm default m=12189696 t=2 p=4 -> ok 514.25s
+[831/1052] id=830 sgx-static 8G m=40640 t=3 p=4 -> ok 16.75s
+[832/1052] id=831 sgx-static 8G m=4096 t=3 p=4 -> ok 16.77s
+[833/1052] id=832 sgx-static 8G m=65536 t=3 p=4 -> ok 17.01s
+[834/1052] id=833 sgx-static 8G m=406336 t=3 p=4 -> ok 17.79s
+[835/1052] id=834 direct  m=812656 t=3 p=4 -> ok 1.89s
+[836/1052] id=835 sgx-static 4G m=65536 t=3 p=4 -> ok 9.09s
+[837/1052] id=836 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.83s
+[838/1052] id=837 sgx-static 4G m=40640 t=3 p=4 -> ok 9.06s
+[839/1052] id=838 sgx-static 8G m=812656 t=3 p=4 -> ok 18.77s
+[840/1052] id=839 sgx-edmm default m=812656 t=1 p=4 -> ok 15.97s
+[841/1052] id=840 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.59s
+[842/1052] id=841 sgx-edmm default m=812656 t=3 p=4 -> ok 16.52s
+[843/1052] id=842 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.09s
+[844/1052] id=843 native  m=81280 t=3 p=4 -> ok 0.12s
+[845/1052] id=844 sgx-static 4G m=4096 t=3 p=4 -> ok 8.94s
+[846/1052] id=845 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.38s
+[847/1052] id=846 native  m=4063232 t=1 p=4 -> ok 1.70s
+[848/1052] id=847 sgx-static 8G m=4063232 t=3 p=1 -> ok 36.78s
+[849/1052] id=848 native  m=4063232 t=1 p=4 -> ok 1.71s
+[850/1052] id=849 sgx-edmm default m=10158080 t=3 p=4 -> ok 391.47s
+[851/1052] id=850 direct  m=40640 t=3 p=4 -> ok 1.36s
+[852/1052] id=851 sgx-edmm default m=812656 t=3 p=4 -> ok 16.41s
+[853/1052] id=852 sgx-static 4G m=81268 t=3 p=1 -> ok 9.04s
+[854/1052] id=853 direct  m=4063232 t=2 p=4 -> ok 3.58s
+[855/1052] id=854 sgx-static 4G m=81268 t=3 p=1 -> ok 9.08s
+[856/1052] id=855 sgx-static 8G m=4063232 t=3 p=1 -> ok 36.93s
+[857/1052] id=856 sgx-static 8G m=812648 t=3 p=1 -> ok 20.44s
+[858/1052] id=857 direct  m=812656 t=2 p=4 -> ok 1.75s
+[859/1052] id=858 native  m=812656 t=3 p=4 -> ok 0.68s
+[860/1052] id=859 direct  m=4096 t=3 p=4 -> ok 1.33s
+[861/1052] id=860 sgx-edmm default m=812656 t=1 p=4 -> ok 15.99s
+[862/1052] id=861 sgx-static 8G m=162544 t=3 p=4 -> ok 17.27s
+[863/1052] id=862 direct  m=4063232 t=2 p=4 -> ok 3.54s
+[864/1052] id=863 direct  m=4063232 t=1 p=4 -> ok 2.74s
+[865/1052] id=864 native  m=162544 t=3 p=4 -> ok 0.17s
+[866/1052] id=865 sgx-edmm default m=12189696 t=2 p=4 -> ok 512.93s
+[867/1052] id=866 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.43s
+[868/1052] id=867 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.40s
+[869/1052] id=868 sgx-static 4G m=65536 t=3 p=4 -> ok 9.14s
+[870/1052] id=869 native  m=65536 t=3 p=4 -> ok 0.10s
+[871/1052] id=870 direct  m=812648 t=3 p=1 -> ok 3.34s
+[872/1052] id=871 sgx-static 4G m=812656 t=3 p=4 -> ok 10.99s
+[873/1052] id=872 sgx-edmm default m=12189696 t=1 p=4 -> ok 359.91s
+[874/1052] id=873 sgx-edmm default m=7313824 t=3 p=4 -> ok 67.07s
+[875/1052] id=874 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.66s
+[876/1052] id=875 sgx-edmm default m=8939120 t=1 p=4 -> ok 169.82s
+[877/1052] id=876 sgx-static 8G m=2031616 t=3 p=4 -> ok 22.02s
+[878/1052] id=877 native  m=2097152 t=3 p=4 -> ok 1.66s
+[879/1052] id=878 sgx-static 4G m=812656 t=1 p=4 -> ok 10.54s
+[880/1052] id=879 sgx-static 4G m=4096 t=3 p=4 -> ok 8.95s
+[881/1052] id=880 sgx-edmm default m=812656 t=1 p=4 -> ok 16.00s
+[882/1052] id=881 native  m=4063232 t=3 p=4 -> ok 3.34s
+[883/1052] id=882 sgx-edmm default m=4096 t=3 p=4 -> ok 10.34s
+[884/1052] id=883 direct  m=812656 t=3 p=4 -> ok 1.90s
+[885/1052] id=884 native  m=406336 t=3 p=4 -> ok 0.36s
+[886/1052] id=885 native  m=40640 t=3 p=4 -> ok 0.08s
+[887/1052] id=886 native  m=4063232 t=1 p=4 -> ok 1.70s
+[888/1052] id=887 sgx-static 4G m=40640 t=3 p=4 -> ok 9.07s
+[889/1052] id=888 sgx-static 4G m=162544 t=3 p=4 -> ok 9.35s
+[890/1052] id=889 direct  m=812656 t=3 p=4 -> ok 1.89s
+[891/1052] id=890 sgx-static 8G m=812656 t=2 p=4 -> ok 18.63s
+[892/1052] id=891 sgx-edmm default m=6094848 t=3 p=4 -> ok 57.39s
+[893/1052] id=892 sgx-edmm default m=8126464 t=3 p=1 -> ok 244.91s
+[894/1052] id=893 sgx-edmm default m=8939120 t=3 p=4 -> ok 216.55s
+[895/1052] id=894 sgx-static 8G m=812656 t=2 p=4 -> ok 18.54s
+[896/1052] id=895 native  m=19456 t=3 p=4 -> ok 0.07s
+[897/1052] id=896 sgx-edmm default m=12189696 t=3 p=4 -> ok 687.32s
+[898/1052] id=897 direct  m=812656 t=1 p=4 -> ok 1.60s
+[899/1052] id=898 sgx-static 4G m=81268 t=3 p=1 -> ok 9.02s
+[900/1052] id=899 sgx-edmm default m=81280 t=3 p=4 -> ok 10.97s
+[901/1052] id=900 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.61s
+[902/1052] id=901 direct  m=2097152 t=3 p=4 -> ok 2.82s
+[903/1052] id=902 sgx-static 8G m=81280 t=3 p=4 -> ok 17.01s
+[904/1052] id=903 direct  m=812656 t=3 p=4 -> ok 4.21s
+[905/1052] id=904 direct  m=2031616 t=3 p=4 -> ok 2.79s
+[906/1052] id=905 sgx-edmm default m=6501184 t=3 p=4 -> ok 60.34s
+[907/1052] id=906 direct  m=4096 t=3 p=4 -> ok 1.33s
+[908/1052] id=907 native  m=81268 t=3 p=1 -> ok 0.24s
+[909/1052] id=908 sgx-static 8G m=812656 t=2 p=4 -> ok 18.73s
+[910/1052] id=909 direct  m=19456 t=3 p=4 -> ok 1.34s
+[911/1052] id=910 sgx-static 4G m=812656 t=3 p=4 -> ok 11.00s
+[912/1052] id=911 sgx-edmm default m=8126464 t=3 p=4 -> ok 109.84s
+[913/1052] id=912 direct  m=162544 t=3 p=4 -> ok 1.44s
+[914/1052] id=913 native  m=812648 t=3 p=1 -> ok 2.12s
+[915/1052] id=914 native  m=19456 t=3 p=4 -> ok 0.07s
+[916/1052] id=915 sgx-edmm default m=81268 t=3 p=1 -> ok 9.97s
+[917/1052] id=916 sgx-edmm default m=812656 t=3 p=4 -> ok 41.58s
+[918/1052] id=917 native  m=40640 t=3 p=4 -> ok 0.09s
+[919/1052] id=918 sgx-static 4G m=812656 t=3 p=4 -> ok 11.03s
+[920/1052] id=919 sgx-static 8G m=6094848 t=3 p=4 -> ok 32.71s
+[921/1052] id=920 sgx-edmm default m=4063232 t=2 p=4 -> ok 40.39s
+[922/1052] id=921 sgx-static 8G m=812648 t=3 p=1 -> ok 20.45s
+[923/1052] id=922 sgx-static 4G m=162544 t=3 p=4 -> ok 9.32s
+[924/1052] id=923 direct  m=2031616 t=3 p=4 -> ok 2.79s
+[925/1052] id=924 direct  m=2031616 t=3 p=4 -> ok 2.80s
+[926/1052] id=925 sgx-static 8G m=4063232 t=3 p=1 -> ok 36.72s
+[927/1052] id=926 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.83s
+[928/1052] id=927 sgx-static 4G m=812648 t=3 p=1 -> ok 12.67s
+[929/1052] id=928 direct  m=2097152 t=3 p=4 -> ok 2.84s
+[930/1052] id=929 sgx-static 8G m=40640 t=3 p=4 -> ok 16.90s
+[931/1052] id=930 sgx-static 8G m=81280 t=3 p=4 -> ok 17.02s
+[932/1052] id=931 native  m=81268 t=3 p=1 -> ok 0.24s
+[933/1052] id=932 sgx-static 8G m=812648 t=3 p=1 -> ok 20.40s
+[934/1052] id=933 native  m=81268 t=3 p=1 -> ok 0.24s
+[935/1052] id=934 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.52s
+[936/1052] id=935 sgx-static 8G m=6501184 t=3 p=4 -> ok 33.98s
+[937/1052] id=936 sgx-static 4G m=812656 t=1 p=4 -> ok 10.61s
+[938/1052] id=937 direct  m=406336 t=3 p=4 -> ok 1.61s
+[939/1052] id=938 sgx-edmm default m=6094848 t=3 p=4 -> ok 57.38s
+[940/1052] id=939 sgx-edmm default m=406336 t=3 p=4 -> ok 13.47s
+[941/1052] id=940 native  m=19456 t=3 p=4 -> ok 0.07s
+[942/1052] id=941 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.45s
+[943/1052] id=942 sgx-edmm default m=812656 t=3 p=4 -> ok 16.54s
+[944/1052] id=943 sgx-static 8G m=4063232 t=1 p=4 -> ok 25.21s
+[945/1052] id=944 native  m=406336 t=3 p=4 -> ok 0.36s
+[946/1052] id=945 native  m=4096 t=3 p=4 -> ok 0.06s
+[947/1052] id=946 direct  m=19456 t=3 p=4 -> ok 1.34s
+[948/1052] id=947 direct  m=812656 t=1 p=4 -> ok 1.60s
+[949/1052] id=948 direct  m=812656 t=1 p=4 -> ok 1.59s
+[950/1052] id=949 direct  m=19456 t=3 p=4 -> ok 1.34s
+[951/1052] id=950 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.12s
+[952/1052] id=951 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.41s
+[953/1052] id=952 native  m=40640 t=3 p=4 -> ok 0.09s
+[954/1052] id=953 sgx-edmm default m=4875888 t=3 p=4 -> ok 47.99s
+[955/1052] id=954 native  m=81280 t=3 p=4 -> ok 0.12s
+[956/1052] id=955 sgx-static 4G m=812656 t=1 p=4 -> ok 10.68s
+[957/1052] id=956 direct  m=81280 t=3 p=4 -> ok 1.38s
+[958/1052] id=957 sgx-edmm default m=8939120 t=2 p=4 -> ok 192.73s
+[959/1052] id=958 direct  m=4063232 t=1 p=4 -> ok 2.77s
+[960/1052] id=959 direct  m=162544 t=3 p=4 -> ok 1.44s
+[961/1052] id=960 native  m=81268 t=3 p=1 -> ok 0.24s
+[962/1052] id=961 sgx-edmm default m=81268 t=3 p=1 -> ok 9.97s
+[963/1052] id=962 sgx-static 8G m=812656 t=1 p=4 -> ok 18.39s
+[964/1052] id=963 sgx-edmm default m=81268 t=3 p=1 -> ok 9.99s
+[965/1052] id=964 sgx-edmm default m=2031616 t=3 p=4 -> ok 26.01s
+[966/1052] id=965 sgx-static 8G m=19456 t=3 p=4 -> ok 16.75s
+[967/1052] id=966 native  m=65536 t=3 p=4 -> ok 0.10s
+[968/1052] id=967 native  m=4063232 t=3 p=4 -> ok 16.38s
+[969/1052] id=968 sgx-static 8G m=812656 t=3 p=4 -> ok 18.79s
+[970/1052] id=969 sgx-static 8G m=7313824 t=3 p=4 -> ok 35.85s
+[971/1052] id=970 sgx-edmm default m=4063232 t=1 p=4 -> ok 39.53s
+[972/1052] id=971 sgx-edmm default m=8939120 t=2 p=4 -> ok 193.72s
+[973/1052] id=972 sgx-edmm default m=65536 t=3 p=4 -> ok 10.80s
+[974/1052] id=973 sgx-static 4G m=812656 t=3 p=4 -> ok 11.02s
+[975/1052] id=974 sgx-static 4G m=81268 t=3 p=1 -> ok 8.97s
+[976/1052] id=975 direct  m=812656 t=3 p=4 -> ok 1.90s
+[977/1052] id=976 sgx-edmm default m=8532800 t=3 p=4 -> ok 168.90s
+[978/1052] id=977 sgx-edmm default m=65536 t=3 p=4 -> ok 10.94s
+[979/1052] id=978 direct  m=406336 t=3 p=4 -> ok 1.62s
+[980/1052] id=979 sgx-static 4G m=406336 t=3 p=4 -> ok 10.02s
+[981/1052] id=980 sgx-edmm default m=6501184 t=3 p=4 -> ok 60.54s
+[982/1052] id=981 direct  m=4096 t=3 p=4 -> ok 1.33s
+[983/1052] id=982 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.23s
+[984/1052] id=983 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.35s
+[985/1052] id=984 sgx-static 8G m=162544 t=3 p=4 -> ok 17.28s
+[986/1052] id=985 native  m=4063232 t=3 p=4 -> ok 16.24s
+[987/1052] id=986 direct  m=81280 t=3 p=4 -> ok 1.38s
+[988/1052] id=987 direct  m=4063232 t=3 p=1 -> ok 12.42s
+[989/1052] id=988 sgx-static 8G m=65536 t=3 p=4 -> ok 16.96s
+[990/1052] id=989 sgx-static 8G m=81268 t=3 p=1 -> ok 16.86s
+[991/1052] id=990 sgx-edmm default m=10158080 t=3 p=4 -> ok 394.03s
+[992/1052] id=991 native  m=19456 t=3 p=4 -> ok 0.07s
+[993/1052] id=992 sgx-edmm default m=2097152 t=3 p=4 -> ok 26.38s
+[994/1052] id=993 sgx-edmm default m=2031616 t=3 p=4 -> ok 25.88s
+[995/1052] id=994 sgx-edmm default m=81280 t=3 p=4 -> ok 10.98s
+[996/1052] id=995 sgx-static 8G m=4875888 t=3 p=4 -> ok 29.55s
+[997/1052] id=996 native  m=2097152 t=3 p=4 -> ok 1.66s
+[998/1052] id=997 native  m=812656 t=2 p=4 -> ok 0.51s
+[999/1052] id=998 direct  m=40640 t=3 p=4 -> ok 1.36s
+[1000/1052] id=999 native  m=2031616 t=3 p=4 -> ok 1.61s
+[1001/1052] id=1000 sgx-static 4G m=81280 t=3 p=4 -> ok 9.17s
+[1002/1052] id=1001 sgx-static 4G m=2031616 t=3 p=4 -> ok 14.27s
+[1003/1052] id=1002 direct  m=81268 t=3 p=1 -> ok 1.50s
+[1004/1052] id=1003 native  m=2031616 t=3 p=4 -> ok 1.62s
+[1005/1052] id=1004 native  m=4875888 t=3 p=4 -> ok 3.99s
+[1006/1052] id=1005 direct  m=2031616 t=3 p=4 -> ok 2.79s
+[1007/1052] id=1006 sgx-static 8G m=406336 t=3 p=4 -> ok 17.77s
+[1008/1052] id=1007 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.42s
+[1009/1052] id=1008 sgx-edmm default m=162544 t=3 p=4 -> ok 11.52s
+[1010/1052] id=1009 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.11s
+[1011/1052] id=1010 sgx-static 8G m=2097152 t=3 p=4 -> ok 22.27s
+[1012/1052] id=1011 sgx-static 8G m=6501184 t=3 p=4 -> ok 33.92s
+[1013/1052] id=1012 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.34s
+[1014/1052] id=1013 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.39s
+[1015/1052] id=1014 sgx-edmm default m=81280 t=3 p=4 -> ok 11.04s
+[1016/1052] id=1015 sgx-edmm default m=7720144 t=3 p=4 -> ok 69.95s
+[1017/1052] id=1016 direct  m=812656 t=2 p=4 -> ok 1.75s
+[1018/1052] id=1017 sgx-edmm default m=40640 t=3 p=4 -> ok 10.70s
+[1019/1052] id=1018 sgx-static 8G m=4063232 t=3 p=4 -> ok 27.37s
+[1020/1052] id=1019 native  m=81280 t=3 p=4 -> ok 0.12s
+[1021/1052] id=1020 sgx-static 4G m=19456 t=3 p=4 -> ok 8.96s
+[1022/1052] id=1021 sgx-static 4G m=2097152 t=3 p=4 -> ok 14.36s
+[1023/1052] id=1022 native  m=19456 t=3 p=4 -> ok 0.07s
+[1024/1052] id=1023 sgx-edmm default m=10158080 t=3 p=4 -> ok 391.23s
+[1025/1052] id=1024 sgx-edmm default m=8126464 t=1 p=4 -> ok 159.91s
+[1026/1052] id=1025 native  m=4063232 t=3 p=1 -> ok 11.35s
+[1027/1052] id=1026 sgx-edmm default m=81280 t=3 p=4 -> ok 11.09s
+[1028/1052] id=1027 direct  m=4063232 t=3 p=4 -> ok 16.55s
+[1029/1052] id=1028 sgx-static 8G m=812656 t=2 p=4 -> ok 18.58s
+[1030/1052] id=1029 sgx-static 8G m=4096 t=3 p=4 -> ok 16.72s
+[1031/1052] id=1030 direct  m=4063232 t=3 p=1 -> ok 12.38s
+[1032/1052] id=1031 native  m=4096 t=3 p=4 -> ok 0.06s
+[1033/1052] id=1032 direct  m=40640 t=3 p=4 -> ok 1.36s
+[1034/1052] id=1033 sgx-static 8G m=7313824 t=2 p=4 -> ok 33.77s
+[1035/1052] id=1034 sgx-static 8G m=406336 t=3 p=4 -> ok 17.83s
+[1036/1052] id=1035 sgx-static 8G m=4063232 t=2 p=4 -> ok 26.23s
+[1037/1052] id=1036 sgx-edmm default m=6907504 t=3 p=4 -> ok 63.84s
+[1038/1052] id=1037 sgx-edmm default m=406336 t=3 p=4 -> ok 13.51s
+[1039/1052] id=1038 sgx-edmm default m=4096 t=3 p=4 -> ok 10.38s
+[1040/1052] id=1039 sgx-edmm default m=4063232 t=3 p=4 -> ok 41.61s
+[1041/1052] id=1040 native  m=2031616 t=3 p=4 -> ok 1.65s
+[1042/1052] id=1041 direct  m=19456 t=3 p=4 -> ok 1.34s
+[1043/1052] id=1042 sgx-static 8G m=6094848 t=3 p=4 -> ok 32.85s
+[1044/1052] id=1043 native  m=4063232 t=2 p=4 -> ok 2.49s
+[1045/1052] id=1044 direct  m=162544 t=3 p=4 -> ok 1.44s
+[1046/1052] id=1045 direct  m=4063232 t=3 p=1 -> ok 12.29s
+[1047/1052] id=1046 sgx-edmm default m=19456 t=3 p=4 -> ok 10.53s
+[1048/1052] id=1047 sgx-edmm default m=812656 t=3 p=4 -> ok 16.63s
+[1049/1052] id=1048 native  m=406336 t=3 p=4 -> ok 0.36s
+[1050/1052] id=1049 native  m=812656 t=3 p=4 -> ok 0.66s
+[1051/1052] id=1050 sgx-edmm default m=4875888 t=3 p=4 -> ok 47.45s
+[1052/1052] id=1051 native  m=162544 t=3 p=4 -> ok 0.18s

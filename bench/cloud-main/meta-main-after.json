@@ -1,0 +1,167 @@
+{
+ "captured": "2026-12-05T09:12:47.013+00:00",
+ "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+ "uname": {
+  "cmd": "uname -a",
+  "rc": 0,
+  "stdout": "Linux iZk1af1mq9mw1ucn338j7yZ 6.8.0-149-generic #149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC  x86_64 x86_64 x86_64 GNU/Linux",
+  "stderr": ""
+ },
+ "kernel_cmdline": "BOOT_IMAGE=/boot/vmlinuz-6.8.0-149-generic root=UUID=a9699f99-5614-4444-be92-d2ef6cfdbaf6 ro vga=792 console=tty0 console=ttyS0,115200n8 net.ifnames=0 noibrs iommu=pt crashkernel=0M-1G:0M,1G-4G:192M,4G-128G:384M,128G-:512M nvme_core.io_timeout=4294967295 nvme_core.admin_timeout=4294967295",
+ "os_release": "PRETTY_NAME=\"Ubuntu 22.04.4 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.4 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy",
+ "lscpu": {
+  "cmd": "lscpu",
+  "rc": 0,
+  "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) Platinum 8369B CPU @ 2.70GHz\nCPU family:                              6\nModel:                                   106\nThread(s) per core:                      2\nCore(s) per socket:                      4\nSocket(s):                               1\nStepping:                                6\nBogoMIPS:                                5399.99\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault ibrs_enhanced fsgsbase tsc_adjust sgx bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves wbnoinvd arat avx512vbmi pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid sgx_lc fsrm arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               192 KiB (4 instances)\nL1i cache:                               128 KiB (4 instances)\nL2 cache:                                5 MiB (4 instances)\nL3 cache:                                48 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Unknown: Dependent on hypervisor status\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Vulnerable\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected",
+  "stderr": ""
+ },
+ "cpu_flags_sgx": [
+  "sgx",
+  "sgx_lc"
+ ],
+ "meminfo": "MemTotal:        7185940 kB\nMemFree:         5144612 kB\nMemAvailable:    6466376 kB\nBuffers:           80416 kB\nCached:          1434156 kB\nSwapCached:            0 kB\nActive:           580112 kB\nInactive:        1057176 kB\nActive(anon):     134384 kB\nInactive(anon):        4 kB\nActive(file):     445728 kB\nInactive(file):  1057172 kB\nUnevictable:       29152 kB\nMlocked:           27616 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:                 8 kB\nWriteback:             0 kB\nAnonPages:        151680 kB\nMapped:           140852 kB\nShmem:              2600 kB\nKReclaimable:      75312 kB\nSlab:             161872 kB\nSReclaimable:      75312 kB\nSUnreclaim:        86560 kB\nKernelStack:        4336 kB\nPageTables:         4024 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     3592968 kB\nCommitted_AS:     701840 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       84064 kB\nVmallocChunk:          0 kB\nPercpu:             5376 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      275724 kB\nDirectMap2M:     7553024 kB\nDirectMap1G:           0 kB",
+ "thp_enabled": "always [madvise] never",
+ "thp_defrag": "always defer defer+madvise [madvise] never",
+ "cpu_governor": "unreadable: FileNotFoundError",
+ "affinity": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "numa": {
+  "cmd": "numactl -H",
+  "rc": 0,
+  "stdout": "available: 1 nodes (0)\nnode 0 cpus: 0 1 2 3 4 5 6 7\nnode 0 size: 7017 MB\nnode 0 free: 5024 MB\nnode distances:\nnode   0 \n  0:  10",
+  "stderr": ""
+ },
+ "sgx_devices": {
+  "/dev/sgx_enclave": true,
+  "/dev/sgx_provision": true,
+  "/dev/sgx_vepc": false,
+  "/dev/sgx/enclave": true,
+  "/dev/isgx": false
+ },
+ "dmesg_sgx": {
+  "cmd": "sh -c dmesg 2>/dev/null | grep -i sgx || journalctl -k --no-pager 2>/dev/null | grep -i sgx",
+  "rc": 0,
+  "stdout": "Dec 05 00:30:20 iZk1af1mq9mw1ucn338j7yZ kernel: sgx: EPC section 0x240000000-0x42fffffff\nDec 05 00:30:20 iZk1af1mq9mw1ucn338j7yZ kernel: sgx: [Firmware Bug]: Unable to map EPC section to online node. Fallback to the NUMA node 0.",
+  "stderr": ""
+ },
+ "sysfs_sgx": {
+  "/sys/devices/system/node/node0/x86/sgx_total_bytes": "8321499136"
+ },
+ "cpuid_leaf7_sgx": {
+  "cmd": "sh -c cpuid -1 -l 0x7 | grep -i sgx",
+  "rc": 0,
+  "stdout": "SGX: Software Guard Extensions supported = true\n      SGX_LC: SGX launch config supported      = true",
+  "stderr": ""
+ },
+ "cpuid_leaf12_s0": {
+  "cmd": "cpuid -1 -l 0x12 -s 0",
+  "rc": 0,
+  "stdout": "CPU:\n   Software Guard Extensions (SGX) capability (0x12/0):\n      SGX1 supported                           = true\n      SGX2 supported                           = true\n      SGX ENCLV E*VIRTCHILD, ESETCONTEXT       = false\n      SGX ENCLS ETRACKC, ERDINFO, ELDBC, ELDUC = false\n      MISCSELECT.EXINFO supported: #PF & #GP   = true\n      MISCSELECT.CPINFO supported: #CP         = false\n      MaxEnclaveSize_Not64 (log2)              = 0x1f (31)\n      MaxEnclaveSize_64 (log2)                 = 0x38 (56)",
+  "stderr": ""
+ },
+ "cpuid_leaf12_s2": {
+  "cmd": "cpuid -1 -l 0x12 -s 2",
+  "rc": 0,
+  "stdout": "CPU:\n   SGX Enclave Page Cache (EPC) enumeration (0x12/0x2):\n      type                     = EPC section\n      section physical address = 0x0000000240000000\n      section size             = 0x00000001f0000000\n      section property         = confidentiality protection only",
+  "stderr": ""
+ },
+ "is_sgx_available": {
+  "cmd": "is-sgx-available",
+  "rc": 3,
+  "stdout": "SGX supported by CPU: true\nSGX1 (ECREATE, EENTER, ...): true\nSGX2 (EAUG, EACCEPT, EMODPR, ...): true\nFlexible Launch Control (IA32_SGXPUBKEYHASH{0..3} MSRs): true\nSGX extensions for virtualizers (EINCVIRTCHILD, EDECVIRTCHILD, ESETCONTEXT): false\nExtensions for concurrent memory management (ETRACKC, ELDBC, ELDUC, ERDINFO): false\nEDECCSSA instruction: false\nCET enclave attributes support (See Table 37-5 in the SDM): false\nKey separation and sharing (KSS) support (CONFIGID, CONFIGSVN, ISVEXTPRODID, ISVFAMILYID report fields): true\nAEX-Notify: false\nMax enclave size (32-bit): 0x80000000\nMax enclave size (64-bit): 0x100000000000000\nEPC size: 0x1f0000000\nSGX driver loaded: true\nAESMD installed: false\nSGX PSW/libsgx installed: false\n#PF/#GP information in EXINFO in MISC region of SSA supported: true\n#CP information in EXINFO in MISC region of SSA supported: false",
+  "stderr": ""
+ },
+ "gramine_sgx_version": {
+  "cmd": "gramine-sgx --version",
+  "rc": 0,
+  "stdout": "Gramine 1.9 (0d1a4b7607592dab4c8a720c962acee3de6b4ca8)",
+  "stderr": ""
+ },
+ "gramine_direct_version": {
+  "cmd": "gramine-direct --version",
+  "rc": 0,
+  "stdout": "Gramine 1.9 (0d1a4b7607592dab4c8a720c962acee3de6b4ca8)",
+  "stderr": ""
+ },
+ "dpkg_gramine": {
+  "cmd": "dpkg -l gramine",
+  "rc": 0,
+  "stdout": "Desired=Unknown/Install/Remove/Purge/Hold\n| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend\n|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)\n||/ Name           Version      Architecture Description\n+++-==============-============-============-==========================================================================\nhi  gramine        1.9          amd64        A lightweight usermode guest OS designed to run a single Linux application",
+  "stderr": ""
+ },
+ "venv_python": {
+  "cmd": "/home/ecs-user/bench/venv/bin/python3 --version",
+  "rc": 0,
+  "stdout": "Python 3.10.12",
+  "stderr": ""
+ },
+ "pip_freeze": {
+  "cmd": "/home/ecs-user/bench/venv/bin/python3 -m pip freeze --all",
+  "rc": 0,
+  "stdout": "argon2-cffi==23.1.0\nargon2-cffi-bindings==26.2.0\ncffi==2.1.1\npip==22.0.2\npycparser==3.11\nsetuptools==59.6.0",
+  "stderr": ""
+ },
+ "bench_kdf_sha256": "acf51187ef8bf64ef62baa108d6163d74bafacb0903392500a48f7348e68f270",
+ "manifests": {
+  "bench-direct.manifest": "f127c668a25fef334388b5ff0636cfe1368b31ac8f8323ddbe731a6caca22a35",
+  "bench-edmm-default.manifest": "48f44b7e1b3cb82b947b9e91376dd34c6ea6bf97e417f6294174f7dfa9424d73",
+  "bench-edmm-default.manifest.sgx": "48f44b7e1b3cb82b947b9e91376dd34c6ea6bf97e417f6294174f7dfa9424d73",
+  "bench-static-1G-noaslr.manifest": "7f0213a7c502e2212a53d7bcd5280d55c7eca2332d5c09e7ba01fa9566feb119",
+  "bench-static-1G-noaslr.manifest.sgx": "7f0213a7c502e2212a53d7bcd5280d55c7eca2332d5c09e7ba01fa9566feb119",
+  "bench-static-1G.manifest": "85ec5b2b9982088bce6f380b32c2cf0e50e13848feaa547346d038b64bae7428",
+  "bench-static-1G.manifest.sgx": "85ec5b2b9982088bce6f380b32c2cf0e50e13848feaa547346d038b64bae7428",
+  "bench-static-4G.manifest": "b3b757d5f1c0d56203cfc447608fa12069cad3ee07040a945a2adf3974ebb0d5",
+  "bench-static-4G.manifest.sgx": "b3b757d5f1c0d56203cfc447608fa12069cad3ee07040a945a2adf3974ebb0d5",
+  "bench-static-8G-noaslr.manifest": "d12ca8cfe650342aba1911e5d53dec980d9af5cdae9bd791ecff3332c9a38700",
+  "bench-static-8G-noaslr.manifest.sgx": "d12ca8cfe650342aba1911e5d53dec980d9af5cdae9bd791ecff3332c9a38700",
+  "bench-static-8G.manifest": "de1cdc7aa3d3a370622ca930663936ddfcad66aea2de146c3b810b058c4d9b6d",
+  "bench-static-8G.manifest.sgx": "de1cdc7aa3d3a370622ca930663936ddfcad66aea2de146c3b810b058c4d9b6d"
+ },
+ "sigstructs": {
+  "bench-edmm-default.sig": {
+   "cmd": "gramine-sgx-sigstruct-view /home/ecs-user/bench/bench-edmm-default.sig",
+   "rc": 0,
+   "stdout": "Attributes:\n    mr_signer: b38c3a8e03cbcc2d3c38d4135115a092b98441d95475453ef40076a5e318f871\n    mr_enclave: 0c5d3fb483f1f32e5a3111004e20eea1ae66e25877ba76cfe1e43ad3f8a49fea\n    isv_prod_id: 0\n    isv_svn: 0\n    debug_enclave: True",
+   "stderr": ""
+  },
+  "bench-static-1G-noaslr.sig": {
+   "cmd": "gramine-sgx-sigstruct-view /home/ecs-user/bench/bench-static-1G-noaslr.sig",
+   "rc": 0,
+   "stdout": "Attributes:\n    mr_signer: b38c3a8e03cbcc2d3c38d4135115a092b98441d95475453ef40076a5e318f871\n    mr_enclave: b7df336add546fcda3248418282d84e7c4563394e0c5dfb54cd8c0bf3240d3ed\n    isv_prod_id: 0\n    isv_svn: 0\n    debug_enclave: True",
+   "stderr": ""
+  },
+  "bench-static-1G.sig": {
+   "cmd": "gramine-sgx-sigstruct-view /home/ecs-user/bench/bench-static-1G.sig",
+   "rc": 0,
+   "stdout": "Attributes:\n    mr_signer: b38c3a8e03cbcc2d3c38d4135115a092b98441d95475453ef40076a5e318f871\n    mr_enclave: ae98dc09a1a4621ecc13fca5b91c61afb888381f2e158edf125d51246cff9666\n    isv_prod_id: 0\n    isv_svn: 0\n    debug_enclave: True",
+   "stderr": ""
+  },
+  "bench-static-4G.sig": {
+   "cmd": "gramine-sgx-sigstruct-view /home/ecs-user/bench/bench-static-4G.sig",
+   "rc": 0,
+   "stdout": "Attributes:\n    mr_signer: b38c3a8e03cbcc2d3c38d4135115a092b98441d95475453ef40076a5e318f871\n    mr_enclave: 765168ac5cd600bf67f4c746661766a6a0ba4e82290413036d122d48a89e59ec\n    isv_prod_id: 0\n    isv_svn: 0\n    debug_enclave: True",
+   "stderr": ""
+  },
+  "bench-static-8G-noaslr.sig": {
+   "cmd": "gramine-sgx-sigstruct-view /home/ecs-user/bench/bench-static-8G-noaslr.sig",
+   "rc": 0,
+   "stdout": "Attributes:\n    mr_signer: b38c3a8e03cbcc2d3c38d4135115a092b98441d95475453ef40076a5e318f871\n    mr_enclave: 5244b20d2feb35803cd9c961c37f0d31d4608b6ef538dd6f24d87bad588eacba\n    isv_prod_id: 0\n    isv_svn: 0\n    debug_enclave: True",
+   "stderr": ""
+  },
+  "bench-static-8G.sig": {
+   "cmd": "gramine-sgx-sigstruct-view /home/ecs-user/bench/bench-static-8G.sig",
+   "rc": 0,
+   "stdout": "Attributes:\n    mr_signer: b38c3a8e03cbcc2d3c38d4135115a092b98441d95475453ef40076a5e318f871\n    mr_enclave: 05ab06ac652d91ceb225436823b55edab765466d3ba7d48fbfde2b7d7729e0ff\n    isv_prod_id: 0\n    isv_svn: 0\n    debug_enclave: True",
+   "stderr": ""
+  }
+ },
+ "plan_sha256": "dfa81477c08db5bbcfedf99255b3ac6a478fb61c1ef1e9def555d376f266ccb8"
+}

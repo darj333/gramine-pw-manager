@@ -1,0 +1,7 @@
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name                          Version               Architecture Description
++++-=============================-=====================-============-==========================================================================
+hi  gramine                       1.9                   amd64        A lightweight usermode guest OS designed to run a single Linux application
+ii  linux-image-6.8.0-149-generic 6.8.0-149.149~22.04.1 amd64        Signed kernel image generic

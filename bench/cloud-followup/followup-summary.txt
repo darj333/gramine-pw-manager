@@ -1,0 +1,15 @@
+60 records, 60 ok, 0 not ok (-)
+digest check over envs ['sgx-edmm']: PASS
+env            encl     m_MiB  t  p   n  kdf_med_ms  kdf_MAD  wall_med_ms
+sgx-edmm    default    7142.4  1  4   5     53557.6     68.2      62840.6
+sgx-edmm    default    7301.1  1  4   5     54632.3    108.3      63909.2
+sgx-edmm    default    7459.8  1  4   5     55821.4    111.3      65104.8
+sgx-edmm    default    7618.6  1  4   5     57058.1    115.2      66326.5
+sgx-edmm    default    7777.3  1  4   5     58904.3    100.6      68226.7
+sgx-edmm    default    7936.0  1  4   5    150884.1    112.3     160201.6
+sgx-edmm    default    7539.2  3  4   5     60604.6     83.2      69937.0
+sgx-edmm    default    7618.6  3  4   5     61291.7    123.8      70586.8
+sgx-edmm    default    7697.9  3  4   5     61933.4    162.3      71232.4
+sgx-edmm    default    7777.3  3  4   5     63118.7    101.1      72470.0
+sgx-edmm    default    7856.6  3  4   5     70997.0    106.9      80309.7
+sgx-edmm    default    7936.0  3  4   5    100844.9     82.4     110160.0
